@@ -1,0 +1,14 @@
+[
+  {
+    "id": "Q-01",
+    "title": "Check PR #59 exact SHA CI and production-like converter smoke; distinguish staging export acceptance.",
+    "status": "pending",
+    "evidence": []
+  },
+  {
+    "id": "Q-02",
+    "title": "Keep release gates and publish flags unchanged; continue authenticated end-to-end export diagnostics.",
+    "status": "pending",
+    "evidence": []
+  }
+]
