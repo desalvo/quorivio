@@ -9,9 +9,10 @@
   "summary": "RC341 feature branch / PR #59; not merged or published by this migration.",
   "progress_percent": 85.25,
   "progress_basis": "Independent readiness per RC341 docs (43 accepted, 17 partial).",
-  "ci_status": "Not re-run by protocol-only migration; inspect exact source and current run(s).",
+  "ci_status": "Protocol push CI 50295494848 failed the exact tracked-file inventory gate; inventory updated for all UAHP files. Recheck new commit CI; no publication requested.",
   "evidence": [
-    "https://github.com/desalvo/quorivio/commit/3cce3052d07cfee0e21f0b56fbca2974504c2189"
+    "https://github.com/desalvo/quorivio/commit/3cce3052d07cfee0e21f0b56fbca2974504c2189",
+    "https://github.com/desalvo/quorivio/actions/runs/50295494848"
   ],
   "detail_paths": [
     "docs/RC341_VISUAL_EXPORT_RUNTIME_GATE_IT_EN.md",

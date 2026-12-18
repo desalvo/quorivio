@@ -1,7 +1,7 @@
 {
   "version": "0.1.0-dev",
   "cycle": 293,
-  "file_count_excluding_manifest": 2678,
+  "file_count_excluding_manifest": 2688,
   "files_sha256_hex_groups": {
     ".dockerignore": [
       "91355ab0",
@@ -73,6 +73,96 @@
       "4c783f9a",
       "bf0f8647"
     ],
+    ".handoff/PROTOCOL.md": [
+      "a61da5f1",
+      "c7c19de9",
+      "bf682311",
+      "cd5eee3b",
+      "76298992",
+      "aaf42ff1",
+      "c6f01a60",
+      "50e900cc"
+    ],
+    ".handoff/history.jsonl": [
+      "29925a19",
+      "25315d53",
+      "9d8b5db9",
+      "33176305",
+      "13a11dd5",
+      "ac4402fb",
+      "fcf81f76",
+      "59ec8f84"
+    ],
+    ".handoff/state.json": [
+      "523703ba",
+      "a2ce6c2e",
+      "1b852eb2",
+      "d4958e83",
+      "02cda3d5",
+      "29934380",
+      "c4de3949",
+      "3a4c08cd"
+    ],
+    ".handoff/state.schema.json": [
+      "bc456ccc",
+      "9ab3bb25",
+      "ab79a3bc",
+      "a9094850",
+      "abba45fd",
+      "fde0d72b",
+      "bfdccbfc",
+      "5642496c"
+    ],
+    ".handoff/tasks.json": [
+      "1fe4e6a9",
+      "ddf01749",
+      "88169f84",
+      "b1af4c91",
+      "76f33306",
+      "eef3831a",
+      "267031f8",
+      "e2f232e8"
+    ],
+    ".handoff/validate.py": [
+      "c12a1188",
+      "019875a5",
+      "9af226a1",
+      "5a07bd79",
+      "26dfba45",
+      "5c069d53",
+      "ee070059",
+      "e6bd6df0"
+    ],
+    "AGENTS.md": [
+      "a89ea4df",
+      "c92f56f7",
+      "c9b4f3d7",
+      "5c7b72a5",
+      "03e9d32a",
+      "9911eecb",
+      "ed96c939",
+      "f47ea7b3"
+    ],
+    "AI_RESUME_PROMPTS.md": [
+      "3501580e",
+      "5cc66505",
+      "3091221c",
+      "2306641f",
+      "ae895520",
+      "73440e9c",
+      "2d69bd07",
+      "b463c84c"
+    ],
+    "CLAUDE.md": [
+      "551bc73b",
+      "7d28dbcc",
+      "897f8178",
+      "85509abf",
+      "94681b1d",
+      "dc65e2aa",
+      "5c92b01d",
+      "390bdebc"
+    ],
     "Dockerfile": [
       "148640fd",
       "4362fbdc",
@@ -92,6 +182,16 @@
       "37b7db60",
       "f3347ec7",
       "a3271127"
+    ],
+    "HANDOFF.md": [
+      "5b74bdd6",
+      "59548797",
+      "82421900",
+      "3db6bf66",
+      "d54966a1",
+      "4b5b55df",
+      "988ca53c",
+      "f32915c6"
     ],
     "LICENSE": [
       "73c273b1",
@@ -6342,6 +6442,36 @@
       "8fd6cf98",
       "0bf97b4c",
       "36573756"
+    ],
+    "docs/RC339_STAGING_EXPORT_SMOKE_IT_EN.md": [
+      "8d954b43",
+      "e6f4ab2d",
+      "4060d0dd",
+      "7e510e7c",
+      "0efd9927",
+      "15c62cc9",
+      "90c79bc3",
+      "3a171036"
+    ],
+    "docs/RC340_VISUAL_EXPORT_502_IT_EN.md": [
+      "68276be0",
+      "72e42b5e",
+      "0665587b",
+      "21e38bc0",
+      "36f1c217",
+      "b1f5dc7a",
+      "e3b73eb5",
+      "00264f9e"
+    ],
+    "docs/RC341_VISUAL_EXPORT_RUNTIME_GATE_IT_EN.md": [
+      "331716f5",
+      "5206240e",
+      "ad94097c",
+      "7c2add02",
+      "2c57a00d",
+      "2277c0c1",
+      "3f420ba0",
+      "8a7fb820"
     ],
     "docs/RC49_HAPROXY_CROSS_NODE_RWX.en.md": [
       "7c1cc75e",
@@ -18763,6 +18893,16 @@
       "55a401c5",
       "c9840386"
     ],
+    "tools/ci_rc341_visual_container_e2e.py": [
+      "3bcde7ec",
+      "0ed6e497",
+      "9616174b",
+      "a9a089d3",
+      "b4dce69a",
+      "fd5e8238",
+      "bfa8eacc",
+      "0aa921ed"
+    ],
     "tools/ci_rc71_lifecycle_postgres.py": [
       "15c9edcd",
       "2fb825f3",
@@ -18892,6 +19032,16 @@
       "dde8a1da",
       "0b146a6e",
       "a2b71e8b"
+    ],
+    "tools/ci_visual_export_smoke.py": [
+      "8a6c71e6",
+      "c1f2a97f",
+      "2315006a",
+      "5a70cc39",
+      "73e4b029",
+      "c7c9aa32",
+      "53a72f95",
+      "a103c16a"
     ],
     "tools/ci_widget_inspector_tooltip_chromium.py": [
       "66ef8da9",
@@ -22352,6 +22502,46 @@
       "fe58f00f",
       "ce687ae0",
       "da53be88"
+    ],
+    "tools/tests/test_rc339_export_smoke.py": [
+      "37f98b98",
+      "19f047d5",
+      "c525c381",
+      "9fad7002",
+      "9d37b0ab",
+      "df1490c2",
+      "e424df47",
+      "0cc9655a"
+    ],
+    "tools/tests/test_rc340_paired_images.py": [
+      "8d345826",
+      "f73aca00",
+      "4216133f",
+      "eef67738",
+      "f0ef1c2f",
+      "82e66ce9",
+      "c632d6c6",
+      "405ce4f5"
+    ],
+    "tools/tests/test_rc341_browser_environment.py": [
+      "a7df6e12",
+      "c8763ab5",
+      "2fc4a7c1",
+      "e77b8406",
+      "d7f8d615",
+      "1101f90c",
+      "5fdb7738",
+      "1d7ea237"
+    ],
+    "tools/tests/test_rc341_visual_diagnostics.py": [
+      "c95d160c",
+      "e05608e9",
+      "b05cb046",
+      "8865069d",
+      "ba15895c",
+      "c6315d49",
+      "bcfd7674",
+      "cf1a2442"
     ],
     "tools/tests/test_rc73_slide_master.py": [
       "2c080f2d",
@@ -26692,96 +26882,6 @@
       "43c9a496",
       "7aa0f4b9",
       "5b715d21"
-    ],
-    "tools/ci_visual_export_smoke.py": [
-      "8a6c71e6",
-      "c1f2a97f",
-      "2315006a",
-      "5a70cc39",
-      "73e4b029",
-      "c7c9aa32",
-      "53a72f95",
-      "a103c16a"
-    ],
-    "tools/tests/test_rc339_export_smoke.py": [
-      "37f98b98",
-      "19f047d5",
-      "c525c381",
-      "9fad7002",
-      "9d37b0ab",
-      "df1490c2",
-      "e424df47",
-      "0cc9655a"
-    ],
-    "docs/RC339_STAGING_EXPORT_SMOKE_IT_EN.md": [
-      "8d954b43",
-      "e6f4ab2d",
-      "4060d0dd",
-      "7e510e7c",
-      "0efd9927",
-      "15c62cc9",
-      "90c79bc3",
-      "3a171036"
-    ],
-    "docs/RC340_VISUAL_EXPORT_502_IT_EN.md": [
-      "68276be0",
-      "72e42b5e",
-      "0665587b",
-      "21e38bc0",
-      "36f1c217",
-      "b1f5dc7a",
-      "e3b73eb5",
-      "00264f9e"
-    ],
-    "tools/tests/test_rc340_paired_images.py": [
-      "8d345826",
-      "f73aca00",
-      "4216133f",
-      "eef67738",
-      "f0ef1c2f",
-      "82e66ce9",
-      "c632d6c6",
-      "405ce4f5"
-    ],
-    "tools/ci_rc341_visual_container_e2e.py": [
-      "3bcde7ec",
-      "0ed6e497",
-      "9616174b",
-      "a9a089d3",
-      "b4dce69a",
-      "fd5e8238",
-      "bfa8eacc",
-      "0aa921ed"
-    ],
-    "docs/RC341_VISUAL_EXPORT_RUNTIME_GATE_IT_EN.md": [
-      "331716f5",
-      "5206240e",
-      "ad94097c",
-      "7c2add02",
-      "2c57a00d",
-      "2277c0c1",
-      "3f420ba0",
-      "8a7fb820"
-    ],
-    "tools/tests/test_rc341_visual_diagnostics.py": [
-      "c95d160c",
-      "e05608e9",
-      "b05cb046",
-      "8865069d",
-      "ba15895c",
-      "c6315d49",
-      "bcfd7674",
-      "cf1a2442"
-    ],
-    "tools/tests/test_rc341_browser_environment.py": [
-      "a7df6e12",
-      "c8763ab5",
-      "2fc4a7c1",
-      "e77b8406",
-      "d7f8d615",
-      "1101f90c",
-      "5fdb7738",
-      "1d7ea237"
     ]
   }
 }

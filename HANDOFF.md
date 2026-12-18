@@ -23,3 +23,6 @@ This is the root navigation and session checkpoint, not a replacement for existi
 
 ## Continuing work / Riprendere
 Follow [AGENTS.md](AGENTS.md), [protocol](.handoff/PROTOCOL.md), [structured state](.handoff/state.json), [tasks](.handoff/tasks.json), [history](.handoff/history.jsonl) and [resume prompts](AI_RESUME_PROMPTS.md). Always inspect current GitHub branch, commit differences and exact-commit CI before edits. In ChatGPT, refresh `Quorivio-HANDOFF-GitHub.md` from GitHub after verification; never treat it as the source of truth. If another model cannot access ChatGPT Library, defer this refresh and report it.
+
+## UAHP inventory reconciliation
+The initial protocol-only CI run [50295494848](https://github.com/desalvo/quorivio/actions/runs/50295494848) correctly rejected new tracked files missing from the active SHA-256 manifest. The manifest now includes every added file; verify new CI before claiming success. Future checkpoints must regenerate the active inventory after changing handoff or any tracked file. No gate bypass or release.
