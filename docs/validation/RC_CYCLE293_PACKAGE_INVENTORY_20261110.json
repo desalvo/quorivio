@@ -84,24 +84,24 @@
       "50e900cc"
     ],
     ".handoff/history.jsonl": [
-      "29925a19",
-      "25315d53",
-      "9d8b5db9",
-      "33176305",
-      "13a11dd5",
-      "ac4402fb",
-      "fcf81f76",
-      "59ec8f84"
+      "08339959",
+      "0c50d6aa",
+      "bd9d639e",
+      "50098563",
+      "f7b2b4d5",
+      "e14205d2",
+      "ae11e0f6",
+      "dd023ae4"
     ],
     ".handoff/state.json": [
-      "523703ba",
-      "a2ce6c2e",
-      "1b852eb2",
-      "d4958e83",
-      "02cda3d5",
-      "29934380",
-      "c4de3949",
-      "3a4c08cd"
+      "1357b966",
+      "2710f7f0",
+      "24458982",
+      "f09ecea9",
+      "7da2dde8",
+      "a3669a6a",
+      "74561bd8",
+      "ab2c804f"
     ],
     ".handoff/state.schema.json": [
       "bc456ccc",
@@ -114,14 +114,14 @@
       "5642496c"
     ],
     ".handoff/tasks.json": [
-      "1fe4e6a9",
-      "ddf01749",
-      "88169f84",
-      "b1af4c91",
-      "76f33306",
-      "eef3831a",
-      "267031f8",
-      "e2f232e8"
+      "755a6813",
+      "944dea55",
+      "cf5c2485",
+      "af738ced",
+      "b76f8106",
+      "2d69738d",
+      "b2e30df5",
+      "b0eb309b"
     ],
     ".handoff/validate.py": [
       "c12a1188",
@@ -184,14 +184,14 @@
       "a3271127"
     ],
     "HANDOFF.md": [
-      "5b74bdd6",
-      "59548797",
-      "82421900",
-      "3db6bf66",
-      "d54966a1",
-      "4b5b55df",
-      "988ca53c",
-      "f32915c6"
+      "d2990d10",
+      "3df29c14",
+      "9fd3f0c1",
+      "cb943907",
+      "8f9bc473",
+      "b824a175",
+      "98123a02",
+      "e4ff46bb"
     ],
     "LICENSE": [
       "73c273b1",
@@ -224,14 +224,14 @@
       "7e87ff22"
     ],
     "apps/api/package.json": [
-      "bbc3f72c",
-      "5fa656ea",
-      "11833728",
-      "fa84666c",
-      "0930f8bb",
-      "67f5739c",
-      "26b6323e",
-      "ffb21db1"
+      "9a095604",
+      "e319f3aa",
+      "61d396a1",
+      "b8bf0428",
+      "32bac626",
+      "52d9bbb9",
+      "8a63843e",
+      "b240cabd"
     ],
     "apps/api/src/api-rate-policy.ts": [
       "c2d3f197",
@@ -2034,14 +2034,14 @@
       "da3c6e30"
     ],
     "apps/web/package.json": [
-      "64c13aed",
-      "1ed7d498",
-      "65907a97",
-      "e856426c",
-      "5c85b115",
-      "439334d2",
-      "3d2b41e0",
-      "13beaff3"
+      "4c9ddd1e",
+      "15729af5",
+      "46674d48",
+      "4d120f22",
+      "df220e22",
+      "dd4e58f4",
+      "7b761e1e",
+      "8cb192e9"
     ],
     "apps/web/public/docs/assets/quorivio-icon.svg": [
       "7eeffa70",
@@ -17794,14 +17794,14 @@
       "f22cbb48"
     ],
     "package-lock.json": [
-      "21cfaa39",
-      "207a410d",
-      "5ac29b2f",
-      "556c0253",
-      "4a4c9ace",
-      "0f1dc854",
-      "9aaa1b49",
-      "470f0d20"
+      "df6deae3",
+      "db07d8b9",
+      "5becabf1",
+      "e1a0f305",
+      "854dac9d",
+      "51f9b662",
+      "23b22e91",
+      "790ec200"
     ],
     "package.json": [
       "e3605aa0",

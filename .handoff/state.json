@@ -2,17 +2,17 @@
   "schema_version": "1.0",
   "repository": "desalvo/quorivio",
   "work_branch": "fix/rc341-visual-export-runtime-e2e",
-  "baseline_source_commit": "3cce3052d07cfee0e21f0b56fbca2974504c2189",
+  "baseline_source_commit": "ee73cf2324e7100e785107e81576d7be7010fe15",
   "status": "active",
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-25",
   "last_agent": "ChatGPT",
-  "summary": "RC341 feature branch / PR #59; not merged or published by this migration.",
+  "summary": "RC342 updates ws to 8.23.4 and Vite to 8.3.8 with matching Rolldown bindings. Local clean install, audit, build and 689 Node tests passed.",
   "progress_percent": 85.25,
   "progress_basis": "Independent readiness per RC341 docs (43 accepted, 17 partial).",
-  "ci_status": "Protocol push CI 50295494848 failed the exact tracked-file inventory gate; inventory updated for all UAHP files. Recheck new commit CI; no publication requested.",
+  "ci_status": "PR run 50296137253 failed the ws audit before the real converter ran. Recheck CI on this checkpoint.",
   "evidence": [
-    "https://github.com/desalvo/quorivio/commit/3cce3052d07cfee0e21f0b56fbca2974504c2189",
-    "https://github.com/desalvo/quorivio/actions/runs/50295494848"
+    "https://github.com/desalvo/quorivio/commit/ee73cf2324e7100e785107e81576d7be7010fe15",
+    "https://github.com/desalvo/quorivio/actions/runs/50296137253"
   ],
   "detail_paths": [
     "docs/RC341_VISUAL_EXPORT_RUNTIME_GATE_IT_EN.md",

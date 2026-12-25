@@ -2,13 +2,27 @@
   {
     "id": "Q-01",
     "title": "Check PR #59 exact SHA CI and production-like converter smoke; distinguish staging export acceptance.",
-    "status": "pending",
-    "evidence": []
+    "status": "in_progress",
+    "evidence": [
+      "https://github.com/desalvo/quorivio/commit/ee73cf2324e7100e785107e81576d7be7010fe15",
+      "https://github.com/desalvo/quorivio/actions/runs/50296137253"
+    ]
   },
   {
     "id": "Q-02",
     "title": "Keep release gates and publish flags unchanged; continue authenticated end-to-end export diagnostics.",
-    "status": "pending",
-    "evidence": []
+    "status": "in_progress",
+    "evidence": [
+      "tools/ci_visual_export_smoke.py"
+    ]
+  },
+  {
+    "id": "Q-03",
+    "title": "Obtain commit-bound independent evidence for 17 partial gates before strict RC.",
+    "status": "blocked",
+    "evidence": [
+      "tools/rc_external_evidence.py",
+      "docs/RC_GATE_MATRIX.json"
+    ]
   }
 ]

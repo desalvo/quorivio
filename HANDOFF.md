@@ -1,28 +1,24 @@
-# quorivio — portable handoff
+# Quorivio — portable handoff
 
-**UAHP v1.0 • 2026-12-18**
+**UAHP v1.0 • 2026-12-25**
 
-Repository: [desalvo/quorivio](https://github.com/desalvo/quorivio)  
-Authorized development branch: `fix/rc341-visual-export-runtime-e2e`  
-Baseline source commit: [`3cce3052d07cfee0e21f0b56fbca2974504c2189`](https://github.com/desalvo/quorivio/commit/3cce3052d07cfee0e21f0b56fbca2974504c2189).
+Repository [desalvo/quorivio](https://github.com/desalvo/quorivio) · `fix/rc341-visual-export-runtime-e2e` · [PR #59](https://github.com/desalvo/quorivio/pull/59)
+Source baseline [ee73cf2324e7](https://github.com/desalvo/quorivio/commit/ee73cf2324e7100e785107e81576d7be7010fe15). This checkpoint is the containing commit.
 
-RC341 feature branch / PR #59; not merged or published by this migration.
+RC342 updates ws to 8.23.4 and Vite to 8.3.8 with matching Rolldown bindings. Local clean install, audit, build and 689 Node tests passed.
 
-Progress: 85.25% — Independent readiness per RC341 docs (43 accepted, 17 partial).
+PR run 50296137253 failed the ws audit before the real converter ran. Recheck CI on this checkpoint.
 
-This is the root navigation and session checkpoint, not a replacement for existing detailed records. The commit containing this handoff is the checkpoint SHA. No code change, new test result, production operation, release, or readiness promotion is asserted by protocol migration.
+Independent RC readiness **85.25%** (weighted, 43 accepted, 17 partial). Strict release requires reviewed external evidence tied to the candidate commit. No tag, release, publication or deployment authorized.
+
+## Next steps / Prossimi passi
+
+Check the image gate and test authenticated PDF/PPTX on a disposable database before merging.
 
 ## Authoritative detailed project records
 - [docs/RC341_VISUAL_EXPORT_RUNTIME_GATE_IT_EN.md](docs/RC341_VISUAL_EXPORT_RUNTIME_GATE_IT_EN.md)
 - [docs/DEVELOPMENT_STATUS.md](docs/DEVELOPMENT_STATUS.md)
 - [docs/DEVELOPMENT_STATUS.it.md](docs/DEVELOPMENT_STATUS.it.md)
 
-## Next steps / Prossimi passi
-- **Q-01:** Check PR #59 exact SHA CI and production-like converter smoke; distinguish staging export acceptance.
-- **Q-02:** Keep release gates and publish flags unchanged; continue authenticated end-to-end export diagnostics.
-
 ## Continuing work / Riprendere
 Follow [AGENTS.md](AGENTS.md), [protocol](.handoff/PROTOCOL.md), [structured state](.handoff/state.json), [tasks](.handoff/tasks.json), [history](.handoff/history.jsonl) and [resume prompts](AI_RESUME_PROMPTS.md). Always inspect current GitHub branch, commit differences and exact-commit CI before edits. In ChatGPT, refresh `Quorivio-HANDOFF-GitHub.md` from GitHub after verification; never treat it as the source of truth. If another model cannot access ChatGPT Library, defer this refresh and report it.
-
-## UAHP inventory reconciliation
-The initial protocol-only CI run [50295494848](https://github.com/desalvo/quorivio/actions/runs/50295494848) correctly rejected new tracked files missing from the active SHA-256 manifest. The manifest now includes every added file; verify new CI before claiming success. Future checkpoints must regenerate the active inventory after changing handoff or any tracked file. No gate bypass or release.
