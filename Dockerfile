@@ -1,4 +1,5 @@
 FROM node:22-alpine3.23 AS build
+RUN apk upgrade --no-cache
 WORKDIR /app
 COPY package*.json ./
 COPY apps/api/package.json apps/api/package.json
@@ -8,6 +9,7 @@ COPY apps/ apps/
 RUN npm run build
 FROM node:22-alpine3.23
 ENV NODE_ENV=production PORT=8080
+RUN apk upgrade --no-cache
 WORKDIR /app
 COPY --from=build /app/package*.json ./
 COPY --from=build /app/apps/api/package.json apps/api/package.json

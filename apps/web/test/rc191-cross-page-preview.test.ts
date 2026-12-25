@@ -15,6 +15,8 @@ test('both panes use independent source pages: presenter results and hidden audi
  assert.deepEqual(visible.map(p=>p.id),['results','outro']);
  assert.equal(rehearsalAudiencePage(visible[0],pages)?.id,'question');
  assert.equal(rehearsalAudiencePage(visible[1],pages)?.id,'outro');
+ assert.equal(rehearsalStartIndex(pages),0);
+ assert.equal(rehearsalStartIndex(pages,''),0);
  assert.equal(rehearsalStartIndex(pages,'question'),0);
  assert.equal(rehearsalStartIndex(pages,'results'),0);
  assert.equal(rehearsalStartIndex(pages,'outro'),1);

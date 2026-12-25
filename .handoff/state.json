@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "repository": "desalvo/quorivio",
+  "work_branch": "fix/rc341-visual-export-runtime-e2e",
+  "baseline_source_commit": "d3363265e90835a273460db17397b59f8088a651",
+  "status": "active",
+  "updated_at": "2026-12-25",
+  "last_agent": "ChatGPT",
+  "summary": "RC344 refreshes Alpine base packages in both stages and Debian packages after APT and zlib checks. 21 container and deployment regressions passed locally.",
+  "progress_percent": 85.25,
+  "progress_basis": "Independent readiness per RC341 docs (43 accepted, 17 partial).",
+  "ci_status": "PR run 51810241777 on d336326 passed validation and both Docker export fixtures (four isolated plus four authenticated documents, anonymous denial and cleanup). Trivy blocked the app for 13 HIGH findings in BusyBox and OpenSSL packages. Converter scan pending. Local RC343 suite passed 2,565 Python tests.",
+  "evidence": [
+    "https://github.com/desalvo/quorivio/commit/d3363265e90835a273460db17397b59f8088a651",
+    "https://github.com/desalvo/quorivio/actions/runs/51810241777"
+  ],
+  "detail_paths": [
+    "docs/RC341_VISUAL_EXPORT_RUNTIME_GATE_IT_EN.md",
+    "docs/DEVELOPMENT_STATUS.md",
+    "docs/DEVELOPMENT_STATUS.it.md"
+  ],
+  "library_backup_filename": "Quorivio-HANDOFF-GitHub.md"
+}

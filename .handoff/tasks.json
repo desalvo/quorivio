@@ -1,0 +1,47 @@
+[
+  {
+    "id": "Q-01",
+    "title": "Check PR #59 exact SHA CI and production-like converter smoke; distinguish staging export acceptance.",
+    "status": "done",
+    "evidence": [
+      "https://github.com/desalvo/quorivio/commit/d3363265e90835a273460db17397b59f8088a651",
+      "https://github.com/desalvo/quorivio/actions/runs/51810241777"
+    ]
+  },
+  {
+    "id": "Q-02",
+    "title": "Keep release gates and publish flags unchanged; continue authenticated end-to-end export diagnostics.",
+    "status": "done",
+    "evidence": [
+      "tools/ci_authenticated_exports.py",
+      "tools/ci_authenticated_stack.sh",
+      "docs/RC341_VISUAL_EXPORT_RUNTIME_GATE_IT_EN.md"
+    ]
+  },
+  {
+    "id": "Q-03",
+    "title": "Obtain commit-bound independent evidence for 17 partial gates before strict RC.",
+    "status": "blocked",
+    "evidence": [
+      "tools/rc_external_evidence.py",
+      "docs/RC_GATE_MATRIX.json"
+    ]
+  },
+  {
+    "id": "Q-04",
+    "title": "Verify the four exports through the actual staging ingress after authorized rollout.",
+    "status": "pending",
+    "evidence": [
+      "tools/ci_visual_export_smoke.py"
+    ]
+  },
+  {
+    "id": "Q-05",
+    "title": "Verify both blocking image scans and full CI after PR merge. If merged, resume on main, verify the live SHA and Actions results first.",
+    "status": "in_progress",
+    "evidence": [
+      "https://github.com/desalvo/quorivio/commit/d3363265e90835a273460db17397b59f8088a651",
+      "https://github.com/desalvo/quorivio/actions/runs/51810241777"
+    ]
+  }
+]
