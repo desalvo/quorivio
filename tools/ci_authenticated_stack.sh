@@ -6,6 +6,11 @@ prefix="quo-$(openssl rand -hex 8)"
 network="$prefix-net"
 volume="$prefix-jobs"
 cleanup() {
+  if [[ "$?" != 0 ]]; then
+    # Print bounded classifications only, never raw container logs or payloads.
+    docker logs "$prefix-worker" 2>&1 | grep -Eo 'conversion rejected: [A-Za-z]+( errno=[0-9]+)? phase=[a-z_]+' | tail -3 || true
+    docker logs "$prefix-api" 2>&1 | grep -Eo 'visual export worker failed [0-9]+ stage=[a-z_]+' | tail -3 || true
+  fi
   docker rm -fv "$prefix-client" "$prefix-api" "$prefix-worker" "$prefix-db" >/dev/null 2>&1 || true
   docker volume rm "$volume" >/dev/null
   docker network rm "$network" >/dev/null
@@ -32,9 +37,9 @@ shared=(--network "$network" --mount "type=volume,src=$volume,dst=/conversions" 
 # The converter image owns /conversions as UID 1000 and seeds the new volume.
 docker run -d --name "$prefix-worker" "${isolated[@]}" "${shared[@]}" \
   --network-alias converter --pids-limit 256 --memory 2g --cpus 2 \
-  -e QUORIVIO_CAPTURE_BASE_URL=http://app:8080 quorivio-converter:gate >/dev/null
+  -e QUORIVIO_CAPTURE_BASE_URL=http://quorivio-api:8080 quorivio-converter:gate >/dev/null
 docker run -d --name "$prefix-api" "${isolated[@]}" "${shared[@]}" \
-  --network-alias app -e ADMIN_EMAIL -e ADMIN_PASSWORD -e AUTH_SECRET -e DATABASE_URL \
+  --network-alias quorivio-api -e ADMIN_EMAIL -e ADMIN_PASSWORD -e AUTH_SECRET -e DATABASE_URL \
   -e PUBLIC_BASE_URL=http://127.0.0.1:8080 -e QUORIVIO_ENABLE_CONVERTER=true \
   -e QUORIVIO_CONVERTER_WORKER_URL=http://converter:8099 \
   -e QUORIVIO_ASSET_DIR=/tmp/assets quorivio:gate >/dev/null

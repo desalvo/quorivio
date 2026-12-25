@@ -4,8 +4,8 @@
     "title": "Check PR #59 exact SHA CI and production-like converter smoke; distinguish staging export acceptance.",
     "status": "in_progress",
     "evidence": [
-      "https://github.com/desalvo/quorivio/commit/27308315b05f2b73ba8522f242de31a2fdada71b",
-      "https://github.com/desalvo/quorivio/actions/runs/51808052773"
+      "https://github.com/desalvo/quorivio/commit/819065e84a0d3c7dd03a13e127d1f99a8683be8b",
+      "https://github.com/desalvo/quorivio/actions/runs/51808785948"
     ]
   },
   {

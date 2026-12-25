@@ -2,17 +2,17 @@
   "schema_version": "1.0",
   "repository": "desalvo/quorivio",
   "work_branch": "fix/rc341-visual-export-runtime-e2e",
-  "baseline_source_commit": "27308315b05f2b73ba8522f242de31a2fdada71b",
+  "baseline_source_commit": "819065e84a0d3c7dd03a13e127d1f99a8683be8b",
   "status": "active",
   "updated_at": "2026-12-25",
   "last_agent": "ChatGPT",
-  "summary": "RC342 fixes the initial page of mapped exports and synchronizes npm v2 workspace metadata. Authenticated PostgreSQL 18.7 tests passed for both roles and formats, including page order, anonymous denial and cleanup. Clean install, build, 689 API tests, 5 routing tests and 38 Python checks passed.",
+  "summary": "RC343 isolates capture from Chromium HTTPS upgrades and adds a Compose network alias. Four authenticated downloads passed locally. RC342 local load: 500/500 WebSockets, zero errors, p95 join 65.8 ms and first snapshot 149.1 ms.",
   "progress_percent": 85.25,
   "progress_basis": "Independent readiness per RC341 docs (43 accepted, 17 partial).",
-  "ci_status": "PR run 51808052773 detected a stale legacy workspace constraint. CI needs to rerun on this revision.",
+  "ci_status": "PR run 51808785948 passed validation and all four isolated image exports but failed the new authenticated Docker PDF test. Recheck both Docker fixtures on this revision.",
   "evidence": [
-    "https://github.com/desalvo/quorivio/commit/27308315b05f2b73ba8522f242de31a2fdada71b",
-    "https://github.com/desalvo/quorivio/actions/runs/51808052773"
+    "https://github.com/desalvo/quorivio/commit/819065e84a0d3c7dd03a13e127d1f99a8683be8b",
+    "https://github.com/desalvo/quorivio/actions/runs/51808785948"
   ],
   "detail_paths": [
     "docs/RC341_VISUAL_EXPORT_RUNTIME_GATE_IT_EN.md",

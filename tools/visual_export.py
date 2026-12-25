@@ -22,6 +22,30 @@ VIEWERS = frozenset(('presenter', 'participant'))
 JOB_RE = re.compile(r'[0-9a-f]{32}\Z')
 ASSET_RE = re.compile(r'[0-9a-fA-F-]{36}\Z')
 MAX_EXPORT_SIZE = 50 * 1024 * 1024
+# A virtual origin, always fulfilled by Playwright. Chromium must not reinterpret
+# Docker DNS names as HTTPS sites or upgrade the internal HTTP transport when
+# the public SPA sends upgrade-insecure-requests.
+CAPTURE_ORIGIN = 'https://capture.invalid'
+
+
+def _serve_internal(route, client, origin, headers=None):
+    """Fetch a validated same-origin GET without following or forwarding redirects."""
+    if route.request.method != 'GET' or not route.request.url.startswith(CAPTURE_ORIGIN + '/'):
+        route.abort()
+        return
+    suffix = route.request.url[len(CAPTURE_ORIGIN):]
+    if suffix.startswith('//'):
+        route.abort()
+        return
+    response = client.get(origin + suffix, headers=headers or {}, max_redirects=0, timeout=30000)
+    try:
+        if 300 <= response.status < 400:
+            route.abort()
+            return
+        route.fulfill(response=response)
+    finally:
+        response.dispose()
+
 
 class VisualExportFailure(Exception):
     """Stable diagnostic stage only; never include slide contents or URLs."""
@@ -158,19 +182,17 @@ def render_deck(workspace: Path, *, view: str, origin: str):
                         args=['--disable-dev-shm-usage', '--disable-extensions', '--no-first-run'])
                 try:
                     context = browser.new_context(viewport={'width': 1280, 'height': 720},
-                        device_scale_factor=1, reduced_motion='reduce', java_script_enabled=True)
+                        device_scale_factor=1, reduced_motion='reduce', java_script_enabled=True, service_workers='block')
                     def route_request(route):
                         request = route.request
                         parsed = urlparse(request.url)
                         # No network outside the internal application origin: a slide
                         # with an external URL must never cause a privileged SSRF.
-                        if f'{parsed.scheme}://{parsed.netloc}' != origin:
+                        if request.method != 'GET' or f'{parsed.scheme}://{parsed.netloc}' != CAPTURE_ORIGIN:
                             route.abort();return
                         route_path = parsed.path
                         if route_path == f'/api/export-render/{workspace.name}':
-                            headers = dict(request.headers)
-                            headers['x-quorivio-capture-token'] = token
-                            route.continue_(headers=headers)
+                            _serve_internal(route, context.request, origin, {'x-quorivio-capture-token': token})
                             return
                         if route_path == f'/api/export-render/{workspace.name}/qr.png' and png_qr:
                             route.fulfill(status=200, body=png_qr, headers={'Content-Type':'image/png', 'Cache-Control':'no-store'})
@@ -193,11 +215,11 @@ def render_deck(workspace: Path, *, view: str, origin: str):
                         # the one-time capture definition, and never open public links.
                         if route_path.startswith('/api/'):
                             route.abort();return
-                        route.continue_()
+                        _serve_internal(route, context.request, origin)
                     context.route('**/*', route_request)
                     page = context.new_page()
                     stage = 'navigate'
-                    page.goto(f'{origin}/export-render/{workspace.name}?view={view}',
+                    page.goto(f'{CAPTURE_ORIGIN}/export-render/{workspace.name}?view={view}',
                               wait_until='domcontentloaded',timeout=45000)
                     stage = 'render'
                     page.wait_for_selector('#quorivio-export-slide[data-export-page="0"]', timeout=45000)

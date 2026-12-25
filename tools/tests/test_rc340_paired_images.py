@@ -22,7 +22,9 @@ class PairedImages(unittest.TestCase):
         self.assertIn('QUORIVIO_IMAGE:-desalvo/quorivio:latest', compose)
         self.assertIn('QUORIVIO_CONVERTER_IMAGE:-desalvo/quorivio-converter:latest', compose)
         self.assertIn('dockerfile: Dockerfile.converter', compose)
-        self.assertIn('QUORIVIO_CAPTURE_BASE_URL: http://app:8080', compose)
+        self.assertIn('QUORIVIO_CAPTURE_BASE_URL: http://quorivio-api:8080', compose)
+        self.assertIn('aliases: [quorivio-api]', compose.split('\n  app:\n', 1)[1])
+        self.assertNotIn('QUORIVIO_CAPTURE_BASE_URL: http://app:8080', compose)
 
     def test_ingress_timeout_defaults_cover_nginx_and_haproxy(self):
         ingress = (ROOT/'helm/quorivio/templates/ingress.yaml').read_text(encoding='utf8')

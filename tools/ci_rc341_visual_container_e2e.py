@@ -116,6 +116,7 @@ def main():
                     content = (dist / "index.html").read_bytes()
                     self.send_response(200)
                     self.send_header("Content-Type", "text/html; charset=utf-8")
+                    self.send_header("Content-Security-Policy", "script-src 'self'; connect-src 'self'; upgrade-insecure-requests")
                     self.send_header("Content-Length", str(len(content)))
                     self.end_headers()
                     self.wfile.write(content)
