@@ -2,17 +2,17 @@
   "schema_version": "1.0",
   "repository": "desalvo/quorivio",
   "work_branch": "fix/rc341-visual-export-runtime-e2e",
-  "baseline_source_commit": "ee73cf2324e7100e785107e81576d7be7010fe15",
+  "baseline_source_commit": "27308315b05f2b73ba8522f242de31a2fdada71b",
   "status": "active",
   "updated_at": "2026-12-25",
   "last_agent": "ChatGPT",
-  "summary": "RC342 updates ws to 8.23.4 and Vite to 8.3.8 with matching Rolldown bindings. Local clean install, audit, build and 689 Node tests passed.",
+  "summary": "RC342 fixes the initial page of mapped exports and synchronizes npm v2 workspace metadata. Authenticated PostgreSQL 18.7 tests passed for both roles and formats, including page order, anonymous denial and cleanup. Clean install, build, 689 API tests, 5 routing tests and 38 Python checks passed.",
   "progress_percent": 85.25,
   "progress_basis": "Independent readiness per RC341 docs (43 accepted, 17 partial).",
-  "ci_status": "PR run 50296137253 failed the ws audit before the real converter ran. Recheck CI on this checkpoint.",
+  "ci_status": "PR run 51808052773 detected a stale legacy workspace constraint. CI needs to rerun on this revision.",
   "evidence": [
-    "https://github.com/desalvo/quorivio/commit/ee73cf2324e7100e785107e81576d7be7010fe15",
-    "https://github.com/desalvo/quorivio/actions/runs/50296137253"
+    "https://github.com/desalvo/quorivio/commit/27308315b05f2b73ba8522f242de31a2fdada71b",
+    "https://github.com/desalvo/quorivio/actions/runs/51808052773"
   ],
   "detail_paths": [
     "docs/RC341_VISUAL_EXPORT_RUNTIME_GATE_IT_EN.md",

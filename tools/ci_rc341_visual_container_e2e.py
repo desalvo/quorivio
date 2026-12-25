@@ -101,7 +101,7 @@ def main():
                 match = re.fullmatch(r"/api/export-render/([0-9a-f]{32})", route)
                 if match:
                     job = match.group(1)
-                    if jobs.get(job) != self.headers.get("x-quorivio-capture-token"):
+                    if job not in jobs or jobs[job] != self.headers.get("x-quorivio-capture-token"):
                         self.send_error(404)
                         return
                     payload = json.dumps(snapshot, ensure_ascii=False).encode()
@@ -228,3 +228,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    subprocess.run(["bash", "tools/ci_authenticated_stack.sh"], cwd=ROOT, check=True, timeout=300)

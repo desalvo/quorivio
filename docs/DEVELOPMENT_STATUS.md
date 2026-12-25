@@ -1,5 +1,7 @@
 # Quorivio 0.1.0-dev — RC293 — Compact visual manuals and product brochures
 
+**RC342 (25 December 2026)** — When the first visible slide mapped a different participant page and the next slide had no mapping, an absent selection matched the second slide. Chromium waited for page zero and the API returned 502. An empty selection now starts at the first visible page. The authenticated regression uses a fresh database and verifies the two backgrounds in order for each of the four PDF/PPTX downloads. Local PostgreSQL 18.7, Chromium and LibreOffice passed. Docker CI and staging are separate checks. Independent readiness remains 85.25%.
+
 **RC341 (15 November 2026) — Runtime visual-export acceptance:** Real converter CI identified Chromium `TargetClosedError` at launch under read-only root; follow-up isolates per-job browser HOME/XDG in writable /tmp and strips worker credentials from the browser environment. Added a mandatory four-mode PDF/PPTX Chromium/LibreOffice runtime smoke using the actual compiled React assets and production-like read-only converter image. Synthetic, local-only presenter/participant decks; no customer credentials or network egress. Regressions in live production still require deployment logs and full authenticated staging acceptance. Independent readiness remains 85.25% (43 accepted, 17 partial). `rc_strict=false`, `publish_image=false`, `publish_latest=false`. See docs/RC341_VISUAL_EXPORT_RUNTIME_GATE_IT_EN.md.
 
 

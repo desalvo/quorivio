@@ -1,7 +1,7 @@
 {
   "version": "0.1.0-dev",
   "cycle": 293,
-  "file_count_excluding_manifest": 2688,
+  "file_count_excluding_manifest": 2690,
   "files_sha256_hex_groups": {
     ".dockerignore": [
       "91355ab0",
@@ -84,24 +84,24 @@
       "50e900cc"
     ],
     ".handoff/history.jsonl": [
-      "08339959",
-      "0c50d6aa",
-      "bd9d639e",
-      "50098563",
-      "f7b2b4d5",
-      "e14205d2",
-      "ae11e0f6",
-      "dd023ae4"
+      "8a8eb857",
+      "031af809",
+      "a6127736",
+      "a61d4334",
+      "1e882768",
+      "3c362e4e",
+      "62deff18",
+      "d24c9f28"
     ],
     ".handoff/state.json": [
-      "1357b966",
-      "2710f7f0",
-      "24458982",
-      "f09ecea9",
-      "7da2dde8",
-      "a3669a6a",
-      "74561bd8",
-      "ab2c804f"
+      "4c9bcc46",
+      "deab7da3",
+      "69c40a0a",
+      "0990afda",
+      "7b2d6664",
+      "73c2a3a7",
+      "9fcc2507",
+      "79f5858e"
     ],
     ".handoff/state.schema.json": [
       "bc456ccc",
@@ -114,14 +114,14 @@
       "5642496c"
     ],
     ".handoff/tasks.json": [
-      "755a6813",
-      "944dea55",
-      "cf5c2485",
-      "af738ced",
-      "b76f8106",
-      "2d69738d",
-      "b2e30df5",
-      "b0eb309b"
+      "d70cbffd",
+      "a005efae",
+      "8d3b0875",
+      "b7a6e926",
+      "93507fdb",
+      "66b369c4",
+      "5b47166b",
+      "c5858714"
     ],
     ".handoff/validate.py": [
       "c12a1188",
@@ -184,14 +184,14 @@
       "a3271127"
     ],
     "HANDOFF.md": [
-      "d2990d10",
-      "3df29c14",
-      "9fd3f0c1",
-      "cb943907",
-      "8f9bc473",
-      "b824a175",
-      "98123a02",
-      "e4ff46bb"
+      "e23357af",
+      "834a320b",
+      "a9a1d0cb",
+      "201cf838",
+      "9d4d6fa8",
+      "7e148615",
+      "ce65de21",
+      "04965b91"
     ],
     "LICENSE": [
       "73c273b1",
@@ -2664,14 +2664,14 @@
       "11496cbe"
     ],
     "apps/web/src/rehearsal-page-routing.ts": [
-      "9482f6e8",
-      "98413956",
-      "3ee08772",
-      "d1ff01e1",
-      "add7fe8f",
-      "6a566e0f",
-      "a7697769",
-      "014908a6"
+      "2ebe4f77",
+      "baf7db54",
+      "79ecd04a",
+      "c0b4c96f",
+      "f9caca03",
+      "0def7467",
+      "ff10779e",
+      "2d1f0f92"
     ],
     "apps/web/src/rehearsal-phone-scale.ts": [
       "42d3fa17",
@@ -3614,14 +3614,14 @@
       "aace8f9a"
     ],
     "apps/web/test/rc191-cross-page-preview.test.ts": [
-      "7e7e9386",
-      "7ce7a94d",
-      "1f43a230",
-      "79b0ec54",
-      "d8bbfb9c",
-      "136ec974",
-      "387d6c7a",
-      "d7160b20"
+      "d820239f",
+      "2223fbd9",
+      "fc6ae623",
+      "5b8c6979",
+      "13e32562",
+      "8a32a6fd",
+      "228a1ca3",
+      "212f147e"
     ],
     "apps/web/test/rc192-linked-question.test.ts": [
       "5c7a14db",
@@ -4934,24 +4934,24 @@
       "455a0f27"
     ],
     "docs/DEVELOPMENT_STATUS.it.md": [
-      "705d7922",
-      "78a72b28",
-      "54fbc497",
-      "71fe0d7b",
-      "3daf287c",
-      "5a607f9d",
-      "88ee829e",
-      "d3d417fa"
+      "830a5230",
+      "c5e12806",
+      "aab70fc8",
+      "0e3c269e",
+      "27935fb5",
+      "ec593753",
+      "cf16c203",
+      "33e50715"
     ],
     "docs/DEVELOPMENT_STATUS.md": [
-      "d0fcbe7e",
-      "c272cc13",
-      "5f398ec8",
-      "9c036b2f",
-      "d987b38e",
-      "b2ab65b2",
-      "655b4ec3",
-      "99cff14b"
+      "90d2ba6c",
+      "002cdccd",
+      "3b370145",
+      "ef9ca709",
+      "8db1d82a",
+      "0971c19d",
+      "b09792a9",
+      "14d40dc1"
     ],
     "docs/DISTRIBUTED_AUTH.en.md": [
       "0353d15d",
@@ -6464,14 +6464,14 @@
       "00264f9e"
     ],
     "docs/RC341_VISUAL_EXPORT_RUNTIME_GATE_IT_EN.md": [
-      "331716f5",
-      "5206240e",
-      "ad94097c",
-      "7c2add02",
-      "2c57a00d",
-      "2277c0c1",
-      "3f420ba0",
-      "8a7fb820"
+      "b54d47ea",
+      "db51e2df",
+      "ff6ca860",
+      "0609059b",
+      "ed629d0c",
+      "cdd5dbd3",
+      "1eb63465",
+      "33288691"
     ],
     "docs/RC49_HAPROXY_CROSS_NODE_RWX.en.md": [
       "7c1cc75e",
@@ -17794,14 +17794,14 @@
       "f22cbb48"
     ],
     "package-lock.json": [
-      "df6deae3",
-      "db07d8b9",
-      "5becabf1",
-      "e1a0f305",
-      "854dac9d",
-      "51f9b662",
-      "23b22e91",
-      "790ec200"
+      "60d4c045",
+      "ddc04d7a",
+      "5264cdf7",
+      "d4630a2f",
+      "3804c1c6",
+      "25206094",
+      "8e5624ce",
+      "a4a109cb"
     ],
     "package.json": [
       "e3605aa0",
@@ -17882,6 +17882,26 @@
       "91dfee0c",
       "825cc44d",
       "5703a318"
+    ],
+    "tools/ci_authenticated_exports.py": [
+      "965c9810",
+      "e0e8997e",
+      "dbc3881f",
+      "7643584b",
+      "0318cce7",
+      "77642aa1",
+      "d96b8679",
+      "f15054d4"
+    ],
+    "tools/ci_authenticated_stack.sh": [
+      "f34efce6",
+      "64cb3d99",
+      "ac97e176",
+      "0c5502cf",
+      "cb562719",
+      "a6abb76e",
+      "5bafda4f",
+      "13693361"
     ],
     "tools/ci_background_context_portal_chromium.py": [
       "01cc9e42",
@@ -18894,14 +18914,14 @@
       "c9840386"
     ],
     "tools/ci_rc341_visual_container_e2e.py": [
-      "3bcde7ec",
-      "0ed6e497",
-      "9616174b",
-      "a9a089d3",
-      "b4dce69a",
-      "fd5e8238",
-      "bfa8eacc",
-      "0aa921ed"
+      "0f925de3",
+      "9ea6b397",
+      "cda9480d",
+      "a5434a9a",
+      "df0ff183",
+      "8b914add",
+      "173ad990",
+      "2c2d0e22"
     ],
     "tools/ci_rc71_lifecycle_postgres.py": [
       "15c9edcd",
@@ -19034,14 +19054,14 @@
       "a2b71e8b"
     ],
     "tools/ci_visual_export_smoke.py": [
-      "8a6c71e6",
-      "c1f2a97f",
-      "2315006a",
-      "5a70cc39",
-      "73e4b029",
-      "c7c9aa32",
-      "53a72f95",
-      "a103c16a"
+      "d5cc959c",
+      "a4b12b48",
+      "1b5baed6",
+      "86bc3345",
+      "709c47d9",
+      "b33df826",
+      "64d4e34e",
+      "94a61fb4"
     ],
     "tools/ci_widget_inspector_tooltip_chromium.py": [
       "66ef8da9",

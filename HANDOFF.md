@@ -3,11 +3,11 @@
 **UAHP v1.0 • 2026-12-25**
 
 Repository [desalvo/quorivio](https://github.com/desalvo/quorivio) · `fix/rc341-visual-export-runtime-e2e` · [PR #59](https://github.com/desalvo/quorivio/pull/59)
-Source baseline [ee73cf2324e7](https://github.com/desalvo/quorivio/commit/ee73cf2324e7100e785107e81576d7be7010fe15). This checkpoint is the containing commit.
+Source baseline [27308315b05f](https://github.com/desalvo/quorivio/commit/27308315b05f2b73ba8522f242de31a2fdada71b). This checkpoint is the containing commit.
 
-RC342 updates ws to 8.23.4 and Vite to 8.3.8 with matching Rolldown bindings. Local clean install, audit, build and 689 Node tests passed.
+RC342 fixes the initial page of mapped exports and synchronizes npm v2 workspace metadata. Authenticated PostgreSQL 18.7 tests passed for both roles and formats, including page order, anonymous denial and cleanup. Clean install, build, 689 API tests, 5 routing tests and 38 Python checks passed.
 
-PR run 50296137253 failed the ws audit before the real converter ran. Recheck CI on this checkpoint.
+PR run 51808052773 detected a stale legacy workspace constraint. CI needs to rerun on this revision.
 
 Independent RC readiness **85.25%** (weighted, 43 accepted, 17 partial). Strict release requires reviewed external evidence tied to the candidate commit. No tag, release, publication or deployment authorized.
 

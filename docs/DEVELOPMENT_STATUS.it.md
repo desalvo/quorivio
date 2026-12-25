@@ -1,5 +1,7 @@
 # Quorivio 0.1.0-dev — RC293 — Manuali visuali compatti e brochure
 
+**RC342 (25 dicembre 2026)** — Se la prima slide rimandava a una pagina diversa per il partecipante e la successiva non aveva una pagina associata, l’assenza di selezione faceva partire la cattura dalla seconda slide. Chromium attendeva la prima fino al timeout e l’API restituiva 502. Ora la cattura parte dalla prima pagina visibile. Il test autenticato su database vuoto controlla l’ordine dei due sfondi nei quattro download PDF/PPTX. Prova locale superata con PostgreSQL 18.7, Chromium e LibreOffice. Restano separati i controlli Docker e staging. Prontezza indipendente invariata all’85,25%.
+
 **RC341 (15 novembre 2026) — Collaudo runtime dell'export visivo:** Il gate reale ha individuato `TargetClosedError` durante il lancio di Chromium in root read-only; la correzione usa HOME/XDG per job in /tmp, senza passare i token del worker al browser. Aggiunto gate CI obbligatorio per quattro esportazioni PDF/PPTX con Chromium/LibreOffice reali, bundle React compilato e immagine converter con root filesystem read-only. Presentazioni sintetiche presentatore/partecipante, senza credenziali o dati utenti né accessi esterni. Per il guasto del deployment reale servono ancora i log e il collaudo autenticato in staging. Avanzamento indipendente invariato 85,25% (43 accettati, 17 parziali). `rc_strict=false`, `publish_image=false`, `publish_latest=false`. Vedi docs/RC341_VISUAL_EXPORT_RUNTIME_GATE_IT_EN.md.
 
 

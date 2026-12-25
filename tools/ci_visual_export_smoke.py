@@ -83,11 +83,11 @@ def make_opener():
     return build_opener(HTTPCookieProcessor(http.cookiejar.CookieJar()), RefuseRedirect())
 
 
-def http_request(opener, base: str, route: str, *, data: bytes | None = None, timeout: int = 120):
+def http_request(opener, base: str, route: str, *, data: bytes | None = None, timeout: int = 120, method: str | None = None):
     headers = {'Accept': 'application/octet-stream'}
     if data is not None:
         headers['Content-Type'] = 'application/json'
-    request = Request(base + route, data=data, headers=headers, method='POST' if data is not None else 'GET')
+    request = Request(base + route, data=data, headers=headers, method=method or ('POST' if data is not None else 'GET'))
     try:
         response = opener.open(request, timeout=timeout)
     except HTTPError as err:
@@ -106,7 +106,7 @@ def http_request(opener, base: str, route: str, *, data: bytes | None = None, ti
         return response.status, response.headers, body
 
 
-def run() -> None:
+def run(*, check_document=None) -> None:
     base = validated_base(os.environ['QUORIVIO_EXPORT_SMOKE_URL'])
     session_id = os.environ['QUORIVIO_EXPORT_SMOKE_SESSION_ID'].strip()
     email = os.environ['QUORIVIO_EXPORT_SMOKE_EMAIL'].strip()
@@ -138,6 +138,8 @@ def run() -> None:
             if headers.get('Content-Type', '').split(';', 1)[0].strip().lower() != expected:
                 raise SmokeFailure(f'{view} {fmt} has wrong Content-Type')
             check_filename(headers.get('Content-Disposition'), view, fmt)
+            if check_document is not None:
+                check_document(view, fmt, payload)
             if fmt == 'pdf':
                 verify_pdf(payload)
                 print(f'PASS {view} PDF: {len(payload)} bytes, correct signature/filename')

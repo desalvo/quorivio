@@ -19,6 +19,8 @@ export function rehearsalAudiencePage<T extends RehearsalPage>(presenter:T|undef
 /** If the editor opens the rehearsal on a page hidden from the presenter,
  * show its owner-facing partner instead of an invisible presenter slide. */
 export function rehearsalStartIndex<T extends RehearsalPage>(pages:readonly T[],selectedId?:string):number{
+ // Exports have no selected page. An absent mapping must never match an absent ID.
+ if(!selectedId)return 0;
  const visible=rehearsalPresenterPages(pages);
  const selected=visible.findIndex(page=>page.id===selectedId);
  if(selected>=0)return selected;

@@ -4,16 +4,18 @@
     "title": "Check PR #59 exact SHA CI and production-like converter smoke; distinguish staging export acceptance.",
     "status": "in_progress",
     "evidence": [
-      "https://github.com/desalvo/quorivio/commit/ee73cf2324e7100e785107e81576d7be7010fe15",
-      "https://github.com/desalvo/quorivio/actions/runs/50296137253"
+      "https://github.com/desalvo/quorivio/commit/27308315b05f2b73ba8522f242de31a2fdada71b",
+      "https://github.com/desalvo/quorivio/actions/runs/51808052773"
     ]
   },
   {
     "id": "Q-02",
     "title": "Keep release gates and publish flags unchanged; continue authenticated end-to-end export diagnostics.",
-    "status": "in_progress",
+    "status": "done",
     "evidence": [
-      "tools/ci_visual_export_smoke.py"
+      "tools/ci_authenticated_exports.py",
+      "tools/ci_authenticated_stack.sh",
+      "docs/RC341_VISUAL_EXPORT_RUNTIME_GATE_IT_EN.md"
     ]
   },
   {
@@ -23,6 +25,14 @@
     "evidence": [
       "tools/rc_external_evidence.py",
       "docs/RC_GATE_MATRIX.json"
+    ]
+  },
+  {
+    "id": "Q-04",
+    "title": "Verify the four exports through the actual staging ingress after authorized rollout.",
+    "status": "pending",
+    "evidence": [
+      "tools/ci_visual_export_smoke.py"
     ]
   }
 ]
