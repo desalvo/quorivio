@@ -84,24 +84,24 @@
       "50e900cc"
     ],
     ".handoff/history.jsonl": [
-      "c10878d2",
-      "65d7c215",
-      "5c637aa5",
-      "233293c8",
-      "7e9dfeeb",
-      "e7801dea",
-      "c67b265f",
-      "9b4b3fe7"
+      "4f889966",
+      "1fdf781c",
+      "263b72ce",
+      "9eb55ea7",
+      "cc41e6f4",
+      "56f0edd2",
+      "729f6e15",
+      "274d5242"
     ],
     ".handoff/state.json": [
-      "8c5b5564",
-      "2fb2fad2",
-      "43bebcd8",
-      "b4dc3118",
-      "a7f77cc2",
-      "af948384",
-      "693d71fd",
-      "8a32ab84"
+      "958512bc",
+      "352ef698",
+      "edba1f84",
+      "ca24baef",
+      "c36144bc",
+      "f7d695fe",
+      "90dcad53",
+      "01c3f343"
     ],
     ".handoff/state.schema.json": [
       "bc456ccc",
@@ -114,14 +114,14 @@
       "5642496c"
     ],
     ".handoff/tasks.json": [
-      "eaf2972c",
-      "b87b4a7e",
-      "c9edc3ee",
-      "12e22ecf",
-      "1a2c4ee7",
-      "73c739ad",
-      "78ebdd1a",
-      "59aba3f6"
+      "0659389d",
+      "284f4fcc",
+      "3c795171",
+      "d8027a48",
+      "a156e355",
+      "82f97468",
+      "004bc27f",
+      "93187cf5"
     ],
     ".handoff/validate.py": [
       "c12a1188",
@@ -164,34 +164,34 @@
       "390bdebc"
     ],
     "Dockerfile": [
-      "148640fd",
-      "4362fbdc",
-      "a018e340",
-      "31eed7a9",
-      "2c2437a5",
-      "925830e9",
-      "5c6ce14c",
-      "640f725a"
+      "d56e7b64",
+      "52c9697b",
+      "6e135de7",
+      "fff5efd0",
+      "9f2cddad",
+      "9867c03b",
+      "6b194230",
+      "83d58c75"
     ],
     "Dockerfile.converter": [
-      "801738e3",
-      "2523e5c7",
-      "e33c7598",
-      "f19bc0f7",
-      "2d608b88",
-      "37b7db60",
-      "f3347ec7",
-      "a3271127"
+      "d05067ee",
+      "b6ab23f7",
+      "563084f8",
+      "d72255ba",
+      "80bf0b7d",
+      "01ccfb39",
+      "95003b7e",
+      "c402fa4e"
     ],
     "HANDOFF.md": [
-      "c89d258f",
-      "bfd01ae5",
-      "93e47974",
-      "9c7d3929",
-      "01d5c0b2",
-      "da4d41f7",
-      "a99e5259",
-      "982053dc"
+      "903247ab",
+      "81e766aa",
+      "b55d7b9e",
+      "6fff9f49",
+      "0e3eb2d3",
+      "00c145ca",
+      "5ef69d62",
+      "61105e27"
     ],
     "LICENSE": [
       "73c273b1",
@@ -4934,24 +4934,24 @@
       "455a0f27"
     ],
     "docs/DEVELOPMENT_STATUS.it.md": [
-      "830a5230",
-      "c5e12806",
-      "aab70fc8",
-      "0e3c269e",
-      "27935fb5",
-      "ec593753",
-      "cf16c203",
-      "33e50715"
+      "3a328011",
+      "4032904d",
+      "18272794",
+      "18a0bb06",
+      "3eb06a15",
+      "f49e5e0c",
+      "b3065d8a",
+      "647e2a51"
     ],
     "docs/DEVELOPMENT_STATUS.md": [
-      "90d2ba6c",
-      "002cdccd",
-      "3b370145",
-      "ef9ca709",
-      "8db1d82a",
-      "0971c19d",
-      "b09792a9",
-      "14d40dc1"
+      "4262a85c",
+      "f3ad790a",
+      "c7fa4150",
+      "f2a1dbc6",
+      "8baa8996",
+      "a2252071",
+      "6134e105",
+      "21839a58"
     ],
     "docs/DISTRIBUTED_AUTH.en.md": [
       "0353d15d",
@@ -22354,14 +22354,14 @@
       "00cc23b1"
     ],
     "tools/tests/test_rc284_container_runtime_build.py": [
-      "4de948e1",
-      "c777be55",
-      "691be708",
-      "39dec83e",
-      "c414288e",
-      "c5b1577e",
-      "34036663",
-      "1b306081"
+      "c0bd2c5f",
+      "a8ce8090",
+      "c8a5b99c",
+      "738a3d15",
+      "6aa2063d",
+      "503f60ca",
+      "86a8e4c6",
+      "85828121"
     ],
     "tools/tests/test_rc284_manual_pdf_gallery.py": [
       "084e0b61",

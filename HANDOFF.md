@@ -3,17 +3,17 @@
 **UAHP v1.0 • 2026-12-25**
 
 Repository [desalvo/quorivio](https://github.com/desalvo/quorivio) · `fix/rc341-visual-export-runtime-e2e` · [PR #59](https://github.com/desalvo/quorivio/pull/59)
-Source baseline [819065e84a0d](https://github.com/desalvo/quorivio/commit/819065e84a0d3c7dd03a13e127d1f99a8683be8b). This checkpoint is the containing commit.
+Source baseline [d3363265e908](https://github.com/desalvo/quorivio/commit/d3363265e90835a273460db17397b59f8088a651). This checkpoint is the containing commit.
 
-RC343 isolates capture from Chromium HTTPS upgrades and adds a Compose network alias. Four authenticated downloads passed locally. RC342 local load: 500/500 WebSockets, zero errors, p95 join 65.8 ms and first snapshot 149.1 ms.
+RC344 refreshes Alpine base packages in both stages and Debian packages after APT and zlib checks. 21 container and deployment regressions passed locally.
 
-PR run 51808785948 passed validation and all four isolated image exports but failed the new authenticated Docker PDF test. Recheck both Docker fixtures on this revision.
+PR run 51810241777 on d336326 passed validation and both Docker export fixtures (four isolated plus four authenticated documents, anonymous denial and cleanup). Trivy blocked the app for 13 HIGH findings in BusyBox and OpenSSL packages. Converter scan pending. Local RC343 suite passed 2,565 Python tests.
 
 Independent RC readiness **85.25%** (weighted, 43 accepted, 17 partial). Strict release requires reviewed external evidence tied to the candidate commit. No tag, release, publication or deployment authorized.
 
 ## Next steps / Prossimi passi
 
-Merge PR #59 only after successful CI, run [full-ci] on main and verify the external review packet separately.
+Verify both image scans and PR CI. Merge into main with [full-ci] only on success. After merge use main and the merge commit as the next baseline. Keep staging and the 17 independent approvals separate.
 
 ## Authoritative detailed project records
 - [docs/RC341_VISUAL_EXPORT_RUNTIME_GATE_IT_EN.md](docs/RC341_VISUAL_EXPORT_RUNTIME_GATE_IT_EN.md)

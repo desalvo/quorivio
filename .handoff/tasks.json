@@ -2,10 +2,10 @@
   {
     "id": "Q-01",
     "title": "Check PR #59 exact SHA CI and production-like converter smoke; distinguish staging export acceptance.",
-    "status": "in_progress",
+    "status": "done",
     "evidence": [
-      "https://github.com/desalvo/quorivio/commit/819065e84a0d3c7dd03a13e127d1f99a8683be8b",
-      "https://github.com/desalvo/quorivio/actions/runs/51808785948"
+      "https://github.com/desalvo/quorivio/commit/d3363265e90835a273460db17397b59f8088a651",
+      "https://github.com/desalvo/quorivio/actions/runs/51810241777"
     ]
   },
   {
@@ -33,6 +33,15 @@
     "status": "pending",
     "evidence": [
       "tools/ci_visual_export_smoke.py"
+    ]
+  },
+  {
+    "id": "Q-05",
+    "title": "Verify both blocking image scans and full CI after PR merge. If merged, resume on main, verify the live SHA and Actions results first.",
+    "status": "in_progress",
+    "evidence": [
+      "https://github.com/desalvo/quorivio/commit/d3363265e90835a273460db17397b59f8088a651",
+      "https://github.com/desalvo/quorivio/actions/runs/51810241777"
     ]
   }
 ]

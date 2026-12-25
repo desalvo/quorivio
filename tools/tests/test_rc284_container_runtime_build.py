@@ -51,6 +51,15 @@ class RC284ContainerBuild(unittest.TestCase):
             with self.subTest(changed=old), self.assertRaises(AssertionError):
                 assert_runtime_install_contract(original.replace(old, new, 1))
 
+    def test_refresh_base_packages_before_installation(self):
+        source = DOCKERFILE.read_text(encoding='utf8')
+        for stage in source.split('FROM node:22-alpine3.23')[1:]:
+            self.assertLess(stage.index('RUN apk upgrade --no-cache'), stage.index('npm install'))
+        converter = (ROOT / 'Dockerfile.converter').read_text(encoding='utf8')
+        refresh = converter.index('--no-install-recommends upgrade;')
+        self.assertLess(converter.index('--only-upgrade zlib1g'), refresh)
+        self.assertLess(refresh, converter.index('poppler-utils'))
+
     def test_build_stage_and_runtime_are_present(self):
         source = DOCKERFILE.read_text(encoding='utf8')
         self.assertIn('FROM node:22-alpine3.23 AS build', source)
