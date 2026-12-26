@@ -122,7 +122,7 @@ async def main():
   launch={'executable_path':os.environ['QUORIVIO_CHROMIUM_PATH']} if os.environ.get('QUORIVIO_CHROMIUM_PATH') else {}
   browser=await pw.chromium.launch(**launch,headless=True,args=['--no-sandbox'])
   headers={'X-Quorivio-Load-Token':os.environ['QUORIVIO_CI_LOAD_TOKEN']} if os.environ.get('QUORIVIO_CI_LOAD_TOKEN') else {}
-  context=await browser.new_context(viewport={'width':1440,'height':950},extra_http_headers=headers,accept_downloads=True)
+  context=await browser.new_context(viewport={'width':1440,'height':950},extra_http_headers=headers,accept_downloads=True,has_touch=True)
   page=await context.new_page();page.set_default_timeout(12000)
   errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
   title='CI real PostgreSQL editor autosave acceptance'
@@ -145,13 +145,27 @@ async def main():
    await expect(editor.get_by_text('Salvato automaticamente')).to_be_visible()
    await open_editor(page,title,session_id=sid,activity_id=aid)
    assert await widgets.first.evaluate('(e)=>parseFloat(e.style.left)')==11
+   # The miniature and canvas must agree after persistence, including the keyboard nudge.
+   geometry='els=>els.map(e=>[e.style.left,e.style.top,e.style.width,e.style.height].map(parseFloat))'
+   thumbs=page.locator('.page-editor-preview-widget')
+   await expect(thumbs).to_have_count(3)
+   assert await thumbs.evaluate_all(geometry)==await widgets.evaluate_all(geometry)
    # Rename the current page through the thumbnail menu. No question options,
    # response history, or widget geometry may be overwritten by a title edit.
-   await page.get_by_role('button',name='Menu pagina 1: crea, duplica, elimina, sposta').click()
+   menu=page.get_by_role('button',name='Menu pagina 1: crea, duplica, elimina, sposta')
+   await menu.tap()
+   actions=page.get_by_role('group',name='Azioni pagina 1',exact=True)
+   await expect(actions).to_be_visible()
+   assert 'Rinomina pagina' in await actions.aria_snapshot()
+   await page.keyboard.press('Escape')
+   await expect(actions).to_be_hidden()
+   await expect(menu).to_be_focused()
+   await expect(menu).to_have_attribute('aria-expanded','false')
+   await page.keyboard.press('Enter')
    # RC218: the selection-aware thumbnail menu explicitly advertises (R), and
    # Ctrl/Cmd+click can change its label to plural. Scope to the portaled page
    # action group so the unrelated canvas-background rename cannot match.
-   actions=page.get_by_role('group',name='Azioni pagina 1',exact=True)
+   await expect(actions.get_by_role('button').first).to_be_focused()
    await expect(actions).to_be_visible()
    rename=actions.get_by_role('button',name=re.compile(r'^Rinomina (?:pagina|pagine selezionate) \(R\)$'))
    await expect(rename).to_have_count(1)

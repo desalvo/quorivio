@@ -38,10 +38,19 @@
   {
     "id": "Q-05",
     "title": "Verify both blocking image scans and full CI after PR merge. If merged, resume on main, verify the live SHA and Actions results first.",
+    "status": "done",
+    "evidence": [
+      "https://github.com/desalvo/quorivio/commit/bf4be79765cc5e0e19d2df008c6281868fc4a3d1",
+      "https://github.com/desalvo/quorivio/actions/runs/51813187078"
+    ]
+  },
+  {
+    "id": "Q-06",
+    "title": "Collect the exact main candidate dossier and validate the private build after full CI.",
     "status": "in_progress",
     "evidence": [
-      "https://github.com/desalvo/quorivio/commit/d3363265e90835a273460db17397b59f8088a651",
-      "https://github.com/desalvo/quorivio/actions/runs/51810241777"
+      "docs/RC345_CANDIDATE_IT_EN.md",
+      "tools/rc_candidate.py"
     ]
   }
 ]

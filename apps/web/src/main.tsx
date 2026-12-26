@@ -2844,6 +2844,9 @@ function openThumbnailMenu(id:string,event:{clientX:number;clientY:number;anchor
 // so its overlay cannot intercept the original trigger's next real click.
 useEffect(()=>{
  if(!pageThumbMenu)return;
+ // The portaled controls are outside the trigger's tab order. Move focus
+ // once on open so Escape reaches the menu after a tap or keyboard launch.
+ document.querySelector<HTMLButtonElement>('.page-editor-thumb-menu-floating button:not(:disabled)')?.focus({preventScroll:true});
  const reposition=()=>{
   const button=document.querySelector<HTMLButtonElement>('.page-editor-thumb-menu-trigger[aria-expanded="true"]');
   if(!button)return;

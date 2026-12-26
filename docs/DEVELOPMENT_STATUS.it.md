@@ -1,5 +1,7 @@
 # Quorivio 0.1.0-dev — RC293 — Manuali visuali compatti e brochure
 
+**[RC345](RC345_CANDIDATE_IT_EN.md) · 2026-12-26** — Raccolta automatica delle prove per le 17 verifiche aperte, focus delle miniature e controlli di identità tra repliche.
+
 **RC343–344 · 25 dicembre 2026** — La [CI 51810241777](https://github.com/desalvo/quorivio/actions/runs/51810241777) ha convalidato il trasporto privato e gli otto export nei container, inclusi i contenuti per ruolo e la pulizia dopo il download autenticato. La scansione dell’app ha segnalato 13 riscontri HIGH su pacchetti BusyBox e OpenSSL. Aggiornati entrambi gli stadi Alpine e i pacchetti Debian del converter, con scansioni bloccanti. Verificare le esecuzioni più recenti della PR e di main. Prontezza indipendente invariata all’85,25%.
 
 **RC342 (25 dicembre 2026)** — Se la prima slide rimandava a una pagina diversa per il partecipante e la successiva non aveva una pagina associata, l’assenza di selezione faceva partire la cattura dalla seconda slide. Chromium attendeva la prima fino al timeout e l’API restituiva 502. Ora la cattura parte dalla prima pagina visibile. Il test autenticato su database vuoto controlla l’ordine dei due sfondi nei quattro download PDF/PPTX. Prova locale superata con PostgreSQL 18.7, Chromium e LibreOffice. Restano separati i controlli Docker e staging. Prontezza indipendente invariata all’85,25%.

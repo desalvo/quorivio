@@ -62,6 +62,10 @@ async def main():
     async with aiohttp.ClientSession(cookie_jar=aiohttp.CookieJar(unsafe=True), timeout=timeout) as admin, \
                aiohttp.ClientSession(cookie_jar=aiohttp.CookieJar(unsafe=True), timeout=timeout) as visitor:
         await api(admin, A, 'POST', '/api/auth/login', {'email': EMAIL, 'password': PASSWORD})
+        if os.getenv('GITHUB_ACTIONS') == 'true':
+            from ci_replica_identity import run
+            capture = os.environ.setdefault('QUORIVIO_CI_SMTP_CAPTURE', '/tmp/quorivio-ci-smtps/mail.jsonl')
+            await run(A, B, HEADERS, admin, capture)
         session = await api(admin, A, 'POST', '/api/sessions', {'title': 'CI two-replica live acceptance'}, 201)
         sid, code = session['id'], session['join_code']
         poll = await api(admin, A, 'POST', f'/api/sessions/{sid}/activities', {
