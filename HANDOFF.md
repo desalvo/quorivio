@@ -1,10 +1,10 @@
 # Quorivio — portable handoff
 
-**UAHP v1.0 · 2026-12-26** · [main](https://github.com/desalvo/quorivio/tree/main) · [baseline 8b7da462c6f7](https://github.com/desalvo/quorivio/commit/8b7da462c6f7068dc7a5bf2a5b61bfd458ef8e3f)
+**UAHP v1.0 · 2026-12-26** · [main](https://github.com/desalvo/quorivio/tree/main) · [baseline 74ccd451d8a3](https://github.com/desalvo/quorivio/commit/74ccd451d8a3b343627089ed283e8f25cc060515)
 
-0.1.0-rc.2 fixes five editor and dashboard findings and tags six manuals. The owner approved the 17 reviews. The 50 stable evidence requirements remain distinct.
+0.1.0-rc.2 adds isolated 500-client crash recovery and browser reconnection checks, improves contrast and ARIA semantics, and checks PDF order and stable evidence integrity. Owner approval covers 17 reviews. External evidence remains pending.
 
-Baseline 8b7da462c6f7 passed full CI 51926455822. RC2 passed the Chromium editor flow with PostgreSQL and eight local axe scans. Validate the containing commit against its own 14 jobs and 72 checks.
+Baseline 74ccd451d8a3 passed full CI 51932085916. Verify each new main commit with its own 14 jobs, 72 checks, recovery report, clean install, upgrade and both preflights.
 
 ## Next steps / Prossimi passi
 
@@ -13,6 +13,7 @@ Run the [virtual RC preflight](docs/RC2_REVIEW_IT_EN.md) with the completed main
 Per riprendere, verificare lo SHA su main e la CI completa. Usare il profilo virtual-rc per la candidata e il profilo stable per la stabile. Conservare le 50 evidenze indipendenti fuori da Git.
 
 ## Authoritative detailed project records
+- [docs/STABLE_LAB_IT_EN.md](docs/STABLE_LAB_IT_EN.md)
 - [docs/RC2_REVIEW_IT_EN.md](docs/RC2_REVIEW_IT_EN.md)
 - [docs/RC1_VIRTUAL_IT_EN.md](docs/RC1_VIRTUAL_IT_EN.md)
 - [docs/RC345_CANDIDATE_IT_EN.md](docs/RC345_CANDIDATE_IT_EN.md)

@@ -1,6 +1,6 @@
 # Quorivio 0.1.0-dev — RC293 — Compact visual manuals and product brochures
 
-**[Quorivio 0.1.0-rc.2](RC2_REVIEW_IT_EN.md)** · Accessible controls and tagged manuals. The owner approved all 17 reviews. External evidence for stable remains separate.
+**[Quorivio 0.1.0-rc.2](RC2_REVIEW_IT_EN.md)** · Accessible controls and tagged manuals. The owner approved all 17 reviews. External evidence for stable remains separate. [Stable checks and crash recovery](STABLE_LAB_IT_EN.md).
 
 **[RC345](RC345_CANDIDATE_IT_EN.md) · 2026-12-26** — Automatic evidence for all 17 open reviews, thumbnail keyboard focus and cross-replica identity checks.
 

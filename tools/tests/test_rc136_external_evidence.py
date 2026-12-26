@@ -77,6 +77,47 @@ class ExternalEvidence(unittest.TestCase):
         self.assertEqual(len(report['unaccepted_gates']),17)
         self.assertTrue(report['external_evidence']['packet_valid'])
 
+    def test_renamed_copy_is_not_independent_evidence(self):
+        self.approve()
+        a, b = [next(iter(row['artifacts'].values())) for row in self.packet['reviews'][:2]]
+        (self.path/b['path']).write_bytes((self.path/a['path']).read_bytes())
+        b['sha256'] = a['sha256']
+        self.write()
+        result = verify_packet(self.path, expected_commit=SHA)
+        self.assertFalse(result['packet_valid'])
+        self.assertEqual(set(result['pending']), {'A1', 'A2'})
+        self.assertEqual(result['verified_reviews'], 15)
+
+    def test_wrong_version_reports_all_reviews_pending(self):
+        self.approve()
+        self.packet['version'] = 'obsolete'
+        self.write()
+        result = verify_packet(self.path, expected_commit=SHA)
+        self.assertFalse(result['packet_valid'])
+        self.assertCountEqual(result['pending'], FACETS)
+
+    def test_import_of_duplicate_content_rolls_back(self):
+        from rc_external_evidence import import_attachment
+        self.write()
+        source = self.path / 'test.txt'
+        source.write_text('fixture for rollback')
+        import_attachment(self.path, 'A1', 'touch-device', source)
+        previous = (self.path / 'reviews.json').read_bytes()
+        with self.assertRaisesRegex(ValueError, 'reused'):
+            import_attachment(self.path, 'A2', 'physical-touch', source)
+        self.assertFalse((self.path / 'attachments/A2_physical-touch.txt').exists())
+        self.assertEqual((self.path / 'reviews.json').read_bytes(), previous)
+
+    def test_duplicate_record_cannot_inflate_review_count(self):
+        self.approve()
+        row = self.packet['reviews'][0]
+        self.packet['reviews'].append(copy.deepcopy(row))
+        self.write()
+        result = verify_packet(self.path, expected_commit=SHA)
+        self.assertFalse(result['packet_valid'])
+        self.assertEqual(result['pending'], [row['gate_id']])
+        self.assertEqual(result['verified_reviews'], 16)
+
     def test_commit_replay_fails(self):
         self.approve()
         result=verify_packet(self.path, expected_commit='b'*40)

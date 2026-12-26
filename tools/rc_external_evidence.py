@@ -181,17 +181,22 @@ def verify_packet(directory: Path, ledger_path: Path | None = None,
         return report
     if not isinstance(packet, dict) or packet.get('schema') != SCHEMA or packet.get('version') != PACKAGE_VERSION:
         issues.append('packet schema/version mismatch')
+        report['pending'] = list(expected)
         return report
     if not isinstance(packet.get('release_commit'), str) or not COMMIT.fullmatch(packet['release_commit']):
         issues.append('invalid release commit')
     if expected_commit is not None and packet.get('release_commit') != expected_commit:
         issues.append('release commit does not match the source being reviewed')
+    if issues:
+        report['pending'] = list(expected)
+        return report
     records = packet.get('reviews')
     if not isinstance(records, list):
         issues.append('reviews must be an array')
         report['pending'] = list(expected)
         return report
     by_id: dict[str, dict] = {}
+    duplicates: set[str] = set()
     for entry in records:
         if not isinstance(entry, dict) or not isinstance(entry.get('gate_id'), str):
             issues.append('malformed gate review record')
@@ -201,14 +206,17 @@ def verify_packet(directory: Path, ledger_path: Path | None = None,
             issues.append('unexpected gate ' + gate[:64])
         elif gate in by_id:
             issues.append('duplicate gate ' + gate)
+            duplicates.add(gate)
         else:
             by_id[gate] = entry
     missing = set(expected) - set(by_id)
     issues.extend('missing review for ' + gate for gate in sorted(missing))
     seen_paths: set[str] = set()
+    digest_owners: dict[str, str] = {}
+    reused = set()
     for gate in expected:
         row = by_id.get(gate)
-        if row is None:
+        if row is None or gate in duplicates:
             report['pending'].append(gate)
             continue
         errs = []
@@ -252,6 +260,12 @@ def verify_packet(directory: Path, ledger_path: Path | None = None,
                     else:
                         if _read_pinned_regular(file) != digest:
                             errs.append('SHA-256 mismatch for ' + facet)
+                        elif digest in digest_owners:
+                            # Neither copy establishes which facet was measured.
+                            reused.update((gate, digest_owners[digest]))
+                            errs.append('attachment content reused across facets: ' + facet)
+                        else:
+                            digest_owners[digest] = gate
                 except (OSError, ValueError) as exc:
                     errs.append('unreadable or changed attachment for ' + facet + ': ' + str(exc))
         if errs:
@@ -259,6 +273,10 @@ def verify_packet(directory: Path, ledger_path: Path | None = None,
             issues.extend(f'{gate}: {issue}' for issue in errs)
         else:
             report['verified_reviews'] += 1
+    if reused:
+        pending = set(report['pending']) | reused
+        report['pending'] = [gate for gate in expected if gate in pending]
+        report['verified_reviews'] = len(expected) - len(pending)
     report['packet_valid'] = not issues and report['verified_reviews'] == len(expected)
     return report
 
@@ -312,6 +330,9 @@ def import_attachment(directory: Path, gate: str, facet: str, source: Path) -> s
             os.fsync(dst.fileno())
         if out.is_symlink() or not out.is_file() or _read_pinned_regular(out) != digest:
             raise ValueError('copied evidence failed destination integrity check')
+        if any(isinstance(item, dict) and item.get('sha256') == digest
+               for record in records for item in record.get('artifacts', {}).values()):
+            raise ValueError('attachment content reused across facets')
         entry.update(path=relative, sha256=digest)
         if tmp.exists() or tmp.is_symlink():
             raise ValueError('temporary review file already exists')

@@ -68,13 +68,25 @@
   {
     "id": "Q-08",
     "title": "Verify the RC2 commit with full Actions, fresh manuals, isolated installation, RC1 upgrade and both preflights.",
-    "status": "in_progress",
+    "status": "done",
     "evidence": [
       "docs/RC2_REVIEW_IT_EN.md",
       "docs/validation/RC2_OWNER_REVIEW.json",
       "tools/rc_virtual.py",
       "tools/ci_rc171_editor_palette_chromium.py",
-      "tools/ci_rc234_palette_chromium.py"
+      "tools/ci_rc234_palette_chromium.py",
+      "https://github.com/desalvo/quorivio/commit/74ccd451d8a3b343627089ed283e8f25cc060515",
+      "https://github.com/desalvo/quorivio/actions/runs/51932085916"
+    ]
+  },
+  {
+    "id": "Q-09",
+    "title": "Repeat full CI, recovery, installation, upgrade and both preflights on each new main commit.",
+    "status": "in_progress",
+    "evidence": [
+      "docs/STABLE_LAB_IT_EN.md",
+      "tools/ci_stable_recovery.py",
+      "tools/ci_recovery_browser.py"
     ]
   }
 ]

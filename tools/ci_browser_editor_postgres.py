@@ -122,6 +122,9 @@ async def verify_editor_controls(page, editor):
  # the name, even if the preview repeats the slide title.
  for name in ('Importa sessione da locale', 'Esporta in locale (.quo)', 'Mostra pagina 1: Real editor'):
   await expect(page.get_by_role('button', name=name, exact=True)).to_have_count(1)
+ for selector in ('.editor-mock-meta', '.editor-presenter-identities'):
+  await expect(editor.locator(selector)).to_have_attribute('role', 'group')
+ await expect(editor.locator('.widget-rich-display[aria-multiline], .widget-rich-display[aria-label]')).to_have_count(0)
  for label in ('Forme', 'Linee'):
   options=editor.get_by_role('button', name='Scegli tipo e formato: '+label, exact=True)
   primary=editor.get_by_role('button', name='Aggiungi widget: '+label, exact=True)

@@ -107,3 +107,10 @@ if __name__=='__main__':
     parser.add_argument('--strict-slo',action='store_true',help='Opt-in 90s hold and complete per-client percentile evidence')
     args=parser.parse_args()
     run(strict_slo=args.strict_slo)
+    # Keep the ordinary load CLI independent of the crash lab. The strict
+    # Actions job already provisions PostgreSQL 18, Docker and Node.
+    if args.strict_slo and os.environ.get('GITHUB_ACTIONS') == 'true':
+        lab = [sys.executable, str(Path(__file__).with_name('ci_stable_recovery.py'))]
+        if os.environ.get('QUORIVIO_CHROMIUM_PATH'):
+            lab.append('--browser')
+        subprocess.run(lab, check=True, timeout=220)

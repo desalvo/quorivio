@@ -31,6 +31,12 @@ class CandidateReview(unittest.TestCase):
                     self.assertGreater(tags['/Figure'], 3)
                     figure = next(i for i in range(1, doc.xref_length())
                                   if doc.xref_get_key(i, 'S')[1] == '/Figure')
+                    heading = next(i for i in range(1, doc.xref_length())
+                                   if doc.xref_get_key(i, 'S')[1] == '/H2')
+                    doc.xref_set_key(heading, 'S', '/H3')
+                    with self.assertRaisesRegex(ValueError, 'bookmarks'):
+                        check_manual(doc, lang, PACKAGE_VERSION)
+                    doc.xref_set_key(heading, 'S', '/H2')
                     doc.xref_set_key(figure, 'Alt', 'null')
                     with self.assertRaisesRegex(ValueError, 'alternative text'):
                         check_manual(doc, lang, PACKAGE_VERSION)
