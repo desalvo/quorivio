@@ -1,7 +1,7 @@
 {
   "version": "0.1.0-dev",
   "cycle": 293,
-  "file_count_excluding_manifest": 2709,
+  "file_count_excluding_manifest": 2710,
   "files_sha256_hex_groups": {
     ".dockerignore": [
       "91355ab0",
@@ -73,6 +73,16 @@
       "4c783f9a",
       "bf0f8647"
     ],
+    ".gitleaksignore": [
+      "33aa7e87",
+      "a75fbf3b",
+      "70e04db6",
+      "5fa4a9f5",
+      "31d35468",
+      "602aa745",
+      "644e6ea6",
+      "5e470e7b"
+    ],
     ".handoff/PROTOCOL.md": [
       "a61da5f1",
       "c7c19de9",
@@ -84,24 +94,24 @@
       "50e900cc"
     ],
     ".handoff/history.jsonl": [
-      "834e3150",
-      "1825b6e8",
-      "03bb69dc",
-      "f0c5854c",
-      "eb2fe3b4",
-      "78f41a9b",
-      "9abd3c70",
-      "49fb5934"
+      "e32a7cf0",
+      "0735fc88",
+      "e442d55e",
+      "4287a845",
+      "0b8dda2e",
+      "84459ecd",
+      "d14d0eb4",
+      "51904efd"
     ],
     ".handoff/state.json": [
-      "4d4fec03",
-      "702433ca",
-      "9f676d4f",
-      "bbfa5668",
-      "2a0f61a6",
-      "748f0d7f",
-      "25134567",
-      "5362d045"
+      "37870b43",
+      "27526b9f",
+      "a5a15d48",
+      "2f3bef67",
+      "c53babec",
+      "0a09e06e",
+      "6dd7a6ed",
+      "c85cb30d"
     ],
     ".handoff/state.schema.json": [
       "bc456ccc",
@@ -114,14 +124,14 @@
       "5642496c"
     ],
     ".handoff/tasks.json": [
-      "86b754ad",
-      "fb28a22b",
-      "809b252f",
-      "75976076",
-      "1c21babe",
-      "2c722df6",
-      "8034d950",
-      "d1046d92"
+      "26879e63",
+      "8974128d",
+      "d7e7cb0d",
+      "d1148154",
+      "d25a5ac6",
+      "aa4d5f32",
+      "b8568937",
+      "7cadc60d"
     ],
     ".handoff/validate.py": [
       "c12a1188",
@@ -184,14 +194,14 @@
       "c402fa4e"
     ],
     "HANDOFF.md": [
-      "95b3e369",
-      "c71988e0",
-      "67d1f7b7",
-      "07ee5400",
-      "c68cab90",
-      "5c062f1a",
-      "8a3c2e94",
-      "82ddbfb5"
+      "09ce6a5e",
+      "343f096c",
+      "4221ea1f",
+      "8fbab975",
+      "18af1762",
+      "0a09596d",
+      "0ac0fd0a",
+      "566dac9e"
     ],
     "LICENSE": [
       "73c273b1",

@@ -94,11 +94,24 @@
   {
     "id": "Q-10",
     "title": "Verify 0.1.0 software on the containing commit. Keep production qualification independent.",
-    "status": "in_progress",
+    "status": "done",
     "evidence": [
       "docs/SOFTWARE_010_IT_EN.md",
       "tools/software_stable.py",
-      "tools/rc_release_preflight.py"
+      "tools/rc_release_preflight.py",
+      "https://github.com/desalvo/quorivio/commit/e21cb74659b41a21bea95fae4548a1d30b0a73ea",
+      "https://github.com/desalvo/quorivio/actions/runs/51942708274"
+    ]
+  },
+  {
+    "id": "Q-11",
+    "title": "Verify the corrected commit and publish 0.1.0 on Docker Hub and GitHub without deployment.",
+    "status": "in_progress",
+    "evidence": [
+      "https://github.com/desalvo/quorivio/actions/runs/52008154522",
+      ".gitleaksignore",
+      "docs/CI_TOTP_SECRET_SCANNER.en.md",
+      "tools/tests/test_rc_cycle64_credential_fixture.py"
     ]
   }
 ]
