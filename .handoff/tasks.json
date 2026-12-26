@@ -72,7 +72,9 @@
     "evidence": [
       "docs/RC2_REVIEW_IT_EN.md",
       "docs/validation/RC2_OWNER_REVIEW.json",
-      "tools/rc_virtual.py"
+      "tools/rc_virtual.py",
+      "tools/ci_rc171_editor_palette_chromium.py",
+      "tools/ci_rc234_palette_chromium.py"
     ]
   }
 ]

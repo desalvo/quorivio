@@ -6,6 +6,7 @@ The end-to-end React click/context-menu flow remains a GitHub CI acceptance.
 """
 from __future__ import annotations
 import asyncio
+import os
 from pathlib import Path
 from playwright.async_api import async_playwright
 
@@ -32,7 +33,7 @@ def html():
 
 async def main():
     async with async_playwright() as p:
-        browser=await p.chromium.launch(headless=True,executable_path='/usr/bin/chromium',args=['--no-sandbox','--disable-dev-shm-usage'])
+        browser=await p.chromium.launch(headless=True,executable_path=os.environ.get('QUORIVIO_CHROMIUM_PATH','/usr/bin/chromium'),args=['--no-sandbox','--disable-dev-shm-usage'])
         try:
             for width,height in [(1440,900),(960,760),(620,740)]:
                 page=await browser.new_page(viewport={'width':width,'height':height},device_scale_factor=1)
@@ -47,14 +48,32 @@ async def main():
                   const toggle=box('.editor-device-switch');
                   const header=box('.editor-mock-header');
                   const slot=box('.editor-canvas-slot');
-                  const options=box('.editor-graphic-options');
                   return {normal:normal.width,line:line.width,shape:shape.width,toggleY:toggle.y,headerY:header.y,headerBottom:header.bottom,
-                          slotY:slot.y,optionsWidth:options.width,scrollW:palette.scrollWidth,clientW:palette.clientWidth,
+                          slotY:slot.y,scrollW:palette.scrollWidth,clientW:palette.clientWidth,
                           paletteHeight:palette.clientHeight,viewportW:innerWidth};
                 }''')
                 assert result['line']<=72 and result['shape']<=72, f'giant graphic icon at {width}: {result}'
                 assert abs(result['line']-result['normal'])<=15, f'graphic button not standard-sized: {result}'
-                assert result['optionsWidth']<=26, f'graphic options overflow: {result}'
+                # Exercise the actual 80% application zoom, then restore the
+                # fixture for the remaining unscaled rail and header checks.
+                targets=await page.evaluate("""() => {
+                  const root=document.documentElement;
+                  const previous=root.style.zoom;
+                  root.style.zoom='80%';
+                  try {
+                    return [...document.querySelectorAll('.editor-graphic-options')].map(el=>{
+                      const b=el.getBoundingClientRect();
+                      const a=el.previousElementSibling.getBoundingClientRect();
+                      const slot=el.parentElement.getBoundingClientRect();
+                      return {width:b.width,height:b.height,gap:b.left-a.right,
+                        contained:b.right<=slot.right+0.5 && b.top>=slot.top && b.bottom<=slot.bottom};
+                    });
+                  } finally { root.style.zoom=previous; }
+                }""")
+                assert len(targets)==2, targets
+                for target in targets:
+                    assert 24<=target['width']<=26 and target['height']>=24, target
+                    assert target['gap']>=0 and target['contained'], target
                 assert result['toggleY']>=result['headerY']-1 and result['toggleY']<result['headerBottom']+1, f'switch not in top header: {result}'
                 assert result['slotY']>=result['headerBottom']-1, f'canvas hidden under header: {result}'
                 assert result['scrollW']<=result['clientW']+3, f'horizontal palette overflow at {width}: {result}'

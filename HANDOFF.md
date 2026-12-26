@@ -1,10 +1,10 @@
 # Quorivio — portable handoff
 
-**UAHP v1.0 · 2026-12-26** · [main](https://github.com/desalvo/quorivio/tree/main) · [baseline 444923adc290](https://github.com/desalvo/quorivio/commit/444923adc290e73e2004de51677f026c7767e8cf)
+**UAHP v1.0 · 2026-12-26** · [main](https://github.com/desalvo/quorivio/tree/main) · [baseline 8b7da462c6f7](https://github.com/desalvo/quorivio/commit/8b7da462c6f7068dc7a5bf2a5b61bfd458ef8e3f)
 
-0.1.0-rc.2 fixes the five RC1 control findings and tags all six bilingual manuals. Owner approved the 17 technical reviews. The 50 stable evidence requirements remain distinct.
+0.1.0-rc.2 fixes five editor and dashboard findings and tags six manuals. The owner approved the 17 reviews. The 50 stable evidence requirements remain distinct.
 
-Baseline 444923adc290 passed full CI 51926455822. RC2 passed the Chromium editor flow with PostgreSQL and eight local axe scans. Validate the containing commit against its own 14 jobs and 72 checks.
+Baseline 8b7da462c6f7 passed full CI 51926455822. RC2 passed the Chromium editor flow with PostgreSQL and eight local axe scans. Validate the containing commit against its own 14 jobs and 72 checks.
 
 ## Next steps / Prossimi passi
 

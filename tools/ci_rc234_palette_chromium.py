@@ -8,6 +8,7 @@ hide tools beyond the horizontal viewport.
 from __future__ import annotations
 
 import asyncio
+import os
 from pathlib import Path
 
 from playwright.async_api import async_playwright
@@ -21,7 +22,7 @@ async def main() -> None:
     async with async_playwright() as playwright:
         browser = await playwright.chromium.launch(
             headless=True,
-            executable_path='/usr/bin/chromium',
+            executable_path=os.environ.get('QUORIVIO_CHROMIUM_PATH','/usr/bin/chromium'),
             args=['--no-sandbox', '--disable-dev-shm-usage'],
         )
         try:
@@ -42,7 +43,10 @@ async def main() -> None:
                             wrap: css.flexWrap, overflowX: css.overflowX, overflowY: css.overflowY,
                             railWidth: rail.getBoundingClientRect().width,
                             tools: tools.length,
-                            toolWidths: tools.map(tool => tool.getBoundingClientRect().width),
+                            // Measure each icon separately from its adjacent options button.
+                            toolWidths: tools.map(tool => tool.querySelector('.editor-icon-tool').getBoundingClientRect().width),
+                            splitWidths: tools.filter(tool => tool.matches('.editor-graphic-wrapper'))
+                                .map(tool => tool.getBoundingClientRect().width),
                             beyondRight: tools.some(tool => tool.getBoundingClientRect().right > box.right + 3),
                         };
                     }''')
@@ -51,6 +55,7 @@ async def main() -> None:
                     assert not metrics['beyondRight'], f'widget tool clipped horizontally at {width}: {metrics}'
                     assert metrics['tools'] == 19, f'widget/graphics tools missing at {width}: {metrics}'
                     assert all(40 <= w <= 72 for w in metrics['toolWidths']), f'oversized icon at {width}: {metrics}'
+                    assert len(metrics['splitWidths']) == 2 and all(94 <= w <= 100 for w in metrics['splitWidths']), metrics
                     assert metrics['gridHeight'] <= min(740 * .3, 198) + 3, f'palette consumes the canvas at {width}: {metrics}'
                     if width <= 760:
                         assert metrics['railWidth'] <= width + 2, f'widget rail exceeds viewport at {width}: {metrics}'

@@ -2,19 +2,19 @@
   "schema_version": "1.0",
   "repository": "desalvo/quorivio",
   "work_branch": "main",
-  "baseline_source_commit": "444923adc290e73e2004de51677f026c7767e8cf",
+  "baseline_source_commit": "8b7da462c6f7068dc7a5bf2a5b61bfd458ef8e3f",
   "status": "active",
   "updated_at": "2026-12-26",
   "last_agent": "ChatGPT",
-  "summary": "0.1.0-rc.2 fixes the five RC1 control findings and tags all six bilingual manuals. Owner approved the 17 technical reviews. The 50 stable evidence requirements remain distinct.",
+  "summary": "0.1.0-rc.2 fixes five editor and dashboard findings and tags six manuals. The owner approved the 17 reviews. The 50 stable evidence requirements remain distinct.",
   "progress_percent": 85.25,
   "progress_basis": "Stable weighted matrix only, 43/60 accepted. Virtual RC is calculated separately for each exact main push by tools/rc_virtual.py.",
-  "ci_status": "Baseline 444923adc290 passed full CI 51926455822. RC2 passed the Chromium editor flow with PostgreSQL and eight local axe scans. Validate the containing commit against its own 14 jobs and 72 checks.",
+  "ci_status": "Run 51931549678 stopped on RC171’s obsolete 26px unscaled cap. RC171 now tests 24–26px at 80% zoom and separation. RC234 measures icons and split groups separately at nine widths. Both passed locally. Rerun the full campaign on this commit.",
   "evidence": [
-    "https://github.com/desalvo/quorivio/commit/444923adc290e73e2004de51677f026c7767e8cf",
-    "https://github.com/desalvo/quorivio/actions/runs/51926455822",
-    "docs/RC2_REVIEW_IT_EN.md",
-    "docs/validation/RC2_OWNER_REVIEW.json"
+    "https://github.com/desalvo/quorivio/commit/8b7da462c6f7068dc7a5bf2a5b61bfd458ef8e3f",
+    "https://github.com/desalvo/quorivio/actions/runs/51931549678",
+    "tools/ci_rc171_editor_palette_chromium.py",
+    "tools/ci_rc234_palette_chromium.py"
   ],
   "detail_paths": [
     "docs/RC2_REVIEW_IT_EN.md",
