@@ -43,6 +43,13 @@ def main()->int:
        *(f"| `{name}` | {status} |" for name,status in report['results'].items()),
        '', 'Independent GDPR/AGID/security, physical devices, public TLS and CSI/NFS RWX are NOT certified by this campaign.',
        'Do not promote RC gates without individual logged evidence and explicit reconciliation.']
+ if report['ok']:
+  from rc_virtual import verify_contract, VERSION, STEPS
+  ledger, _ = verify_contract()
+  rows.extend(['', f'### {VERSION} · virtual RC',
+               f'{len(ledger)} gates mapped to {len(STEPS)} required steps.',
+               'After completion, verify the main push, steps and artifacts against this commit.',
+               'Stable acceptance and publication remain separate.'])
  text='\n'.join(rows)+'\n'
  print(text)
  if os.environ.get('GITHUB_STEP_SUMMARY'):

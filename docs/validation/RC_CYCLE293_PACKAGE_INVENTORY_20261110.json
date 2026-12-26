@@ -1,7 +1,7 @@
 {
   "version": "0.1.0-dev",
   "cycle": 293,
-  "file_count_excluding_manifest": 2694,
+  "file_count_excluding_manifest": 2697,
   "files_sha256_hex_groups": {
     ".dockerignore": [
       "91355ab0",
@@ -84,24 +84,24 @@
       "50e900cc"
     ],
     ".handoff/history.jsonl": [
-      "37eba5d2",
-      "055bb6dd",
-      "e21787d5",
-      "fe8a96c9",
-      "23051170",
-      "36c6a484",
-      "a6a360ce",
-      "2c216080"
+      "e62b9123",
+      "003be9aa",
+      "1a20c6aa",
+      "51da7ab8",
+      "c9f108a8",
+      "00730df1",
+      "e38a07c6",
+      "98958a66"
     ],
     ".handoff/state.json": [
-      "5caf52d8",
-      "b5a8a69d",
-      "47efcb29",
-      "fff52a26",
-      "e74a8aa4",
-      "9cc814c9",
-      "31e2de10",
-      "b5fa9709"
+      "1773fc7e",
+      "78be7916",
+      "a124937a",
+      "83663b0b",
+      "13286907",
+      "1ab39175",
+      "076bfcc7",
+      "9c7fc26d"
     ],
     ".handoff/state.schema.json": [
       "bc456ccc",
@@ -114,14 +114,14 @@
       "5642496c"
     ],
     ".handoff/tasks.json": [
-      "0fd7ebfb",
-      "ef099ba0",
-      "b5df1e83",
-      "61efa91b",
-      "53f49893",
-      "b109b17b",
-      "859f4040",
-      "c7cf4097"
+      "c8501096",
+      "408b405f",
+      "bdda3f06",
+      "c37fe745",
+      "78a74e2f",
+      "076e9696",
+      "630c8df4",
+      "50e67c02"
     ],
     ".handoff/validate.py": [
       "c12a1188",
@@ -184,14 +184,14 @@
       "c402fa4e"
     ],
     "HANDOFF.md": [
-      "c655cc34",
-      "74f94cd4",
-      "47238d5f",
-      "22291357",
-      "ee477095",
-      "1c8ef87b",
-      "81412a18",
-      "b8941b2e"
+      "25581bc1",
+      "dca3593e",
+      "3afe2eee",
+      "3a28e76a",
+      "32c1e9be",
+      "1c5d0c4e",
+      "2a61e711",
+      "ef7cdf9b"
     ],
     "LICENSE": [
       "73c273b1",
@@ -204,34 +204,34 @@
       "59abfd73"
     ],
     "README.it.md": [
-      "396a8a6d",
-      "e1f5dd58",
-      "18021b57",
-      "7b8664cd",
-      "157cdf2e",
-      "511b8ce1",
-      "0dd8928e",
-      "fd382086"
+      "f9c85db1",
+      "6d403ceb",
+      "1ea2ed2a",
+      "7dec21f5",
+      "0e067936",
+      "e1e82760",
+      "3d6d5468",
+      "7675095f"
     ],
     "README.md": [
-      "b9826952",
-      "1cd5c140",
-      "5bc01ce8",
-      "5b62a737",
-      "7c99bc02",
-      "fcee5ac1",
-      "cc6cd906",
-      "7e87ff22"
+      "28775359",
+      "0e6a9dfe",
+      "45c5715d",
+      "32141083",
+      "11bd5c10",
+      "bb796495",
+      "be201007",
+      "d449d653"
     ],
     "apps/api/package.json": [
-      "9a095604",
-      "e319f3aa",
-      "61d396a1",
-      "b8bf0428",
-      "32bac626",
-      "52d9bbb9",
-      "8a63843e",
-      "b240cabd"
+      "0f5d8b1a",
+      "12f01b63",
+      "59f78108",
+      "fce48b23",
+      "b5aa207c",
+      "78841a5e",
+      "04135525",
+      "68ebb57b"
     ],
     "apps/api/src/api-rate-policy.ts": [
       "c2d3f197",
@@ -2034,14 +2034,14 @@
       "da3c6e30"
     ],
     "apps/web/package.json": [
-      "4c9ddd1e",
-      "15729af5",
-      "46674d48",
-      "4d120f22",
-      "df220e22",
-      "dd4e58f4",
-      "7b761e1e",
-      "8cb192e9"
+      "5da348dd",
+      "1a191068",
+      "fc0af730",
+      "2c7514ce",
+      "f43d745e",
+      "cbe37bf3",
+      "3d2bd9b6",
+      "bf46856b"
     ],
     "apps/web/public/docs/assets/quorivio-icon.svg": [
       "7eeffa70",
@@ -2434,14 +2434,14 @@
       "54a62e5d"
     ],
     "apps/web/src/main.tsx": [
-      "3415cf77",
-      "73d990e5",
-      "9878bebb",
-      "a3291eb2",
-      "65b58c89",
-      "38a45df8",
-      "df37b717",
-      "1089e2a3"
+      "2d5b6e57",
+      "ad04f840",
+      "7a692a76",
+      "840bc699",
+      "e294af60",
+      "f12c8f3e",
+      "770d51b2",
+      "5953e2af"
     ],
     "apps/web/src/main.tsx.orig": [
       "9230e5a3",
@@ -4854,24 +4854,24 @@
       "949f2c92"
     ],
     "docs/COMPLETION_HANDOFF.it.md": [
-      "a49f660e",
-      "6cba2ad9",
-      "fa4006ff",
-      "91370c29",
-      "42145f3a",
-      "804006ae",
-      "eec4bae0",
-      "85b296ec"
+      "51b3d0b9",
+      "5af970a8",
+      "ca0e29cd",
+      "1bfb7dd6",
+      "393e6bb7",
+      "0b6153e2",
+      "d7cb7154",
+      "3ef439c1"
     ],
     "docs/COMPLETION_HANDOFF.md": [
-      "f91755f6",
-      "c1bf0a5e",
-      "815e492b",
-      "bf8ab8c0",
-      "fbce5b10",
-      "3f724778",
-      "02317d1e",
-      "5a06adb0"
+      "92e0fca3",
+      "ef7428b2",
+      "cd85ac45",
+      "31deba45",
+      "98fca54e",
+      "4099829e",
+      "5d433d4f",
+      "5eb0816c"
     ],
     "docs/CONVERSION_ATOMIC_PUBLISH.en.md": [
       "20d0f241",
@@ -4934,24 +4934,24 @@
       "455a0f27"
     ],
     "docs/DEVELOPMENT_STATUS.it.md": [
-      "6b58bed8",
-      "15bb7e51",
-      "faa22640",
-      "5e7d3b93",
-      "bd1cf1bc",
-      "a38ba53d",
-      "1b4f350b",
-      "3d62dfe6"
+      "59391c36",
+      "0d208a2c",
+      "49719797",
+      "0e0daff7",
+      "d77d2c45",
+      "2b5f0e0b",
+      "1007b4f4",
+      "66070cdc"
     ],
     "docs/DEVELOPMENT_STATUS.md": [
-      "546c163c",
-      "3b75f913",
-      "8c6aef26",
-      "dff02246",
-      "b7307921",
-      "426a7004",
-      "cda1ce2a",
-      "c394c491"
+      "50638828",
+      "f1fd3ae8",
+      "03885696",
+      "76922b5a",
+      "29450664",
+      "ce394b79",
+      "cacd4722",
+      "f644f685"
     ],
     "docs/DISTRIBUTED_AUTH.en.md": [
       "0353d15d",
@@ -6312,6 +6312,16 @@
       "bf6e7c44",
       "a2610eb7",
       "954f6dcb"
+    ],
+    "docs/RC1_VIRTUAL_IT_EN.md": [
+      "c9156b78",
+      "e71508a1",
+      "72788c4b",
+      "9a3a9447",
+      "e043dcd3",
+      "8f783878",
+      "8a5c4a7a",
+      "df701904"
     ],
     "docs/RC270_HELM_BACKUP_EXAMPLE.yaml": [
       "70a98dbd",
@@ -17714,14 +17724,14 @@
       "37f7e5cc"
     ],
     "helm/quorivio/Chart.yaml": [
-      "56e3964a",
-      "3ce8339e",
-      "9b8a094f",
-      "7f76d198",
-      "ea00e644",
-      "33ebc1a9",
-      "8d93acc5",
-      "d6b4e9ed"
+      "dc64c2d0",
+      "165b7573",
+      "f6f73d1c",
+      "a1c24e9f",
+      "b9b33a25",
+      "c47d7ff6",
+      "a883a54a",
+      "376dc1cb"
     ],
     "helm/quorivio/templates/assets-pvc.yaml": [
       "450f9150",
@@ -17804,24 +17814,24 @@
       "f22cbb48"
     ],
     "package-lock.json": [
-      "60d4c045",
-      "ddc04d7a",
-      "5264cdf7",
-      "d4630a2f",
-      "3804c1c6",
-      "25206094",
-      "8e5624ce",
-      "a4a109cb"
+      "b10c38c1",
+      "c5dcea85",
+      "814648c8",
+      "9db8c484",
+      "427417bd",
+      "90f12b4c",
+      "837ee361",
+      "a7517a31"
     ],
     "package.json": [
-      "e3605aa0",
-      "e9d9c1fb",
-      "c823d814",
-      "18029c37",
-      "1069f923",
-      "03772159",
-      "b067eefb",
-      "7f10d3cc"
+      "38ab89d7",
+      "fd28f54a",
+      "a75f4b2d",
+      "601e05cf",
+      "2331a706",
+      "17a848c6",
+      "701e46f5",
+      "49402966"
     ],
     "tools/aggregate_load_500.py": [
       "62b45082",
@@ -18944,14 +18954,14 @@
       "7c3de199"
     ],
     "tools/ci_rc_gate_summary.py": [
-      "db8f3fec",
-      "4b6a03d5",
-      "aec540c8",
-      "b6f48453",
-      "5be4e72b",
-      "ceffacbe",
-      "e8526646",
-      "5b16fbb5"
+      "d24ac5d3",
+      "d2f71562",
+      "d36c7158",
+      "9943cedc",
+      "88dd863a",
+      "a510b446",
+      "b0e72747",
+      "5bcc57c3"
     ],
     "tools/ci_rc_public_stage_chromium.py": [
       "279f3516",
@@ -19424,34 +19434,34 @@
       "401f54b3"
     ],
     "tools/rc_campaign_result_gate.py": [
-      "bd1c157b",
-      "52b1774d",
-      "6ed25e3e",
-      "0c182c8f",
-      "ffa834a3",
-      "a5c6d050",
-      "4cc71f33",
-      "702ab5ad"
+      "47a7f4c0",
+      "31c6229c",
+      "249db6b3",
+      "6dd02c00",
+      "880530d2",
+      "92e13686",
+      "d95315c2",
+      "e62b797b"
     ],
     "tools/rc_candidate.py": [
-      "8c31b54b",
-      "363cd52a",
-      "7c2a87a2",
-      "5e103900",
-      "273de502",
-      "14eee753",
-      "947d43a8",
-      "25ca3607"
+      "8078910d",
+      "62d08724",
+      "aef15438",
+      "86a3caaf",
+      "483258c0",
+      "f2718b3d",
+      "804dfe8c",
+      "35cc2e72"
     ],
     "tools/rc_external_evidence.py": [
-      "b230598e",
-      "793baf99",
-      "30116098",
-      "e08da361",
-      "bc710ef7",
-      "ad103dc2",
-      "6859fc2c",
-      "e8052139"
+      "eb11bc51",
+      "d4f94e46",
+      "6b8fb1cd",
+      "ffe0b1e6",
+      "2694432b",
+      "29a2614a",
+      "7c8dff56",
+      "dbb63a18"
     ],
     "tools/rc_gate_audit.py": [
       "e38a4936",
@@ -19484,14 +19494,24 @@
       "7e097876"
     ],
     "tools/rc_release_preflight.py": [
-      "e92c193e",
-      "ed70578f",
-      "1d64d7a1",
-      "3d0df12b",
-      "16a45e67",
-      "793a75cc",
-      "81d16eba",
-      "5b1a5235"
+      "aa1d1e0c",
+      "a7a04fe1",
+      "bb8085ef",
+      "816f5526",
+      "3751401b",
+      "3467c51e",
+      "3fbfcb32",
+      "dd11641a"
+    ],
+    "tools/rc_virtual.py": [
+      "b191092b",
+      "07386f9f",
+      "47df34a3",
+      "60c9a0cd",
+      "3a5af626",
+      "08af622a",
+      "444188c3",
+      "98809748"
     ],
     "tools/recover_conversion_lock.py": [
       "a40810c0",
@@ -22594,14 +22614,14 @@
       "cf1a2442"
     ],
     "tools/tests/test_rc345_candidate.py": [
-      "f56e83fd",
-      "e8344e8b",
-      "b5f3150f",
-      "17e501f4",
-      "b7969481",
-      "ddeca28d",
-      "9959b270",
-      "a03b6bc8"
+      "cc503199",
+      "69cada9d",
+      "b1a27014",
+      "35a88234",
+      "4e57f82f",
+      "0bc4a6de",
+      "3b84d803",
+      "3a63990a"
     ],
     "tools/tests/test_rc73_slide_master.py": [
       "2c080f2d",
@@ -23992,6 +24012,16 @@
       "6e415760",
       "5e848c0b",
       "64481c77"
+    ],
+    "tools/tests/test_virtual_rc.py": [
+      "f5ef2ddb",
+      "7f3a4d54",
+      "2b52dc64",
+      "8f960568",
+      "cdff8a5e",
+      "8f736898",
+      "7cd4e8e9",
+      "48c5e24a"
     ],
     "tools/tests/test_visual_export.py": [
       "0da18e80",

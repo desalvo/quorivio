@@ -1,21 +1,19 @@
 # Quorivio — portable handoff
 
-**UAHP v1.0 • 2026-12-26**
+**UAHP v1.0 · 2026-12-26** · [main](https://github.com/desalvo/quorivio/tree/main) · [baseline 0e55f48e1e0a](https://github.com/desalvo/quorivio/commit/0e55f48e1e0af20b53c2e129deeaea9539eb4e61)
 
-Repository [desalvo/quorivio](https://github.com/desalvo/quorivio) · `main` · [PR #59](https://github.com/desalvo/quorivio/pull/59)
-Source baseline [bf4be79765cc](https://github.com/desalvo/quorivio/commit/bf4be79765cc5e0e19d2df008c6281868fc4a3d1). This checkpoint is the containing commit.
+0.1.0-rc.1 separates virtual RC acceptance from independent stable approval. Verify all 60 gates against 72 exact Actions steps, 14 jobs and three archives on the containing commit.
 
-RC345 restores thumbnail menu focus, checks touch and keyboard geometry, exercises reset and MFA across replicas, and automates technical evidence for 17 partial gates plus private attachment intake.
-
-PR #59 merged. Full main run 51813187078 passed both image scans and 14 jobs including summary on bf4be79765cc. Local RC345 Chromium, PostgreSQL, TLS mail and two-replica tests passed, with 1,280 Node tests green.
-
-Independent RC readiness **85.25%** (weighted, 43 accepted, 17 partial). Strict release requires reviewed external evidence tied to the candidate commit. No tag, release, publication or deployment authorized.
+Baseline 0e55f48 passed full CI 51884594416. RC1 compiled locally and passed 1,280 Node tests and 42 focused checks. No completion is inferred for the containing commit until its own full campaign and preflight pass.
 
 ## Next steps / Prossimi passi
 
-Verify the containing main commit's [full-ci] results and run tools/rc_candidate.py on that SHA. Review 50 external facets independently before promotion. Use the same SHA for staging only when authorized.
+Run the [virtual RC preflight](docs/RC1_VIRTUAL_IT_EN.md) with the completed main run ID and the exact checkout. A passing result is valid only for that commit. Production-like virtual tests are accepted for this RC. Physical devices, live providers and independent reviews stay separate. The stable matrix remains at **85.25%** (43 accepted, 17 partial). No publication, tag, release or deployment authorized.
+
+Per riprendere, verificare lo SHA su main e la CI completa. Usare il profilo virtual-rc per la candidata e il profilo stable per la stabile. Conservare le 50 evidenze indipendenti fuori da Git.
 
 ## Authoritative detailed project records
+- [docs/RC1_VIRTUAL_IT_EN.md](docs/RC1_VIRTUAL_IT_EN.md)
 - [docs/RC345_CANDIDATE_IT_EN.md](docs/RC345_CANDIDATE_IT_EN.md)
 - [docs/RC341_VISUAL_EXPORT_RUNTIME_GATE_IT_EN.md](docs/RC341_VISUAL_EXPORT_RUNTIME_GATE_IT_EN.md)
 - [docs/DEVELOPMENT_STATUS.md](docs/DEVELOPMENT_STATUS.md)

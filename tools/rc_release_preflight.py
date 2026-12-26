@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""Fail-closed release candidate readiness report, without invented sign-offs.
-
-Default mode is diagnostic and safe for every CI push. --strict refuses an RC
-when any gate is not accepted or evidence/required files are missing.
-"""
+"""Separate virtual RC and stable acceptance. Default to the independent gate."""
 from __future__ import annotations
 import argparse
 import json
@@ -38,11 +34,11 @@ def preflight(root: Path = ROOT, ledger: Path = LEDGER,
         proof = verify_packet(evidence_dir, ledger_path=ledger, expected_commit=release_commit)
     elif evidence_dir is not None:
         proof = {'packet_valid': False, 'reason': 'Exact reviewed release commit missing'}
-    return {'release_candidate_ready': not missing and not unaccepted and proof['packet_valid'],
+    return {'profile': 'stable', 'release_candidate_ready': not missing and not unaccepted and proof['packet_valid'],
             'score': result['score'], 'external_evidence': proof, 'missing_required_files': missing,
             'unaccepted_gates': unaccepted, 'gate_count': len(doc['gates']),
             'accepted_gates': len(doc['gates']) - len(unaccepted),
-            'policy': 'RC requires every gate accepted with reviewed evidence; local tests alone never promote gates.'}
+            'policy': 'Stable release requires every gate accepted with reviewed evidence; local tests alone never promote gates.'}
 
 def _audit_custom(ledger: Path) -> dict:
     from rc_gate_audit import VALID
@@ -58,13 +54,29 @@ def main() -> int:
     parser.add_argument('--evidence-dir', type=Path,
                         help='private external-review packet directory (not stored in Git)')
     parser.add_argument('--commit', help='exact reviewed 40-character commit SHA')
+    parser.add_argument('--profile', choices=('stable','virtual-rc'), default='stable')
+    source=parser.add_mutually_exclusive_group()
+    source.add_argument('--run', type=int, help='completed GitHub Actions main push run ID')
+    source.add_argument('--trusted-actions-export', type=Path,
+                        help='offline replay of a trusted Actions API export, never untrusted input')
     args=parser.parse_args()
     evidence_dir = args.evidence_dir or (Path(os.environ['QUORIVIO_RC_EVIDENCE_DIR'])
                       if os.environ.get('QUORIVIO_RC_EVIDENCE_DIR') else None)
     expected_commit = args.commit or os.environ.get('GITHUB_SHA')
-    if args.strict and (evidence_dir is None or not expected_commit):
+    if args.profile == 'virtual-rc':
+        if not expected_commit or not (args.run or args.trusted_actions_export):
+            parser.error('virtual-rc requires --commit and --run or --trusted-actions-export')
+    elif args.run is not None or args.trusted_actions_export:
+        parser.error('Actions evidence is only valid for --profile virtual-rc')
+    elif args.strict and (evidence_dir is None or not expected_commit):
         parser.error('--strict requires evidence dir and reviewed commit (or QUORIVIO_RC_EVIDENCE_DIR and GITHUB_SHA)')
     report=preflight(evidence_dir=evidence_dir, release_commit=expected_commit)
+    if args.profile == 'virtual-rc':
+        from rc_virtual import verify
+        try:
+            report=verify(expected_commit, args.run, args.trusted_actions_export, report)
+        except (ValueError, KeyError, TypeError, OSError) as exc:
+            parser.error(f'virtual RC verification failed: {exc}')
     rendered=json.dumps(report,indent=2,ensure_ascii=False)
     print(rendered)
     if args.output:

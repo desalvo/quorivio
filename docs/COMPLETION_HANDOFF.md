@@ -1,5 +1,7 @@
 # RC293 — Illustrated documentation and brochures handoff
 
+**[Quorivio 0.1.0-rc.1](RC1_VIRTUAL_IT_EN.md)** · Virtual acceptance for 60 criteria. Stable release review remains separate.
+
 **RC302 handoff (2026-11-10):** New paired app/converter native Docker Hub publisher built on RC301 merged SHA `d18b14129afe8850b5df549213e5d56ba03a47b3`. Build both architectures natively for both images, upload distinct per-architecture digests, check converter manifests before moving app tags, and publish matching SHA/latest converter tags after app manifests. Manual and explicit-commit paths retain production environment and consent. Do not mistake app-only run 42897981990 for converter publication. See `docs/RC_CYCLE302_JOINT_DOCKER_HUB.en.md`. Strict RC external 17 gates remain pending, **85.25%**.
 
 

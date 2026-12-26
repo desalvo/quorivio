@@ -1,5 +1,7 @@
 # Quorivio 0.1.0-dev — RC293 — Manuali visuali compatti e brochure
 
+**[Quorivio 0.1.0-rc.1](RC1_VIRTUAL_IT_EN.md)** · Verifica virtuale su 60 criteri. Le verifiche indipendenti per la stabile restano separate.
+
 **[RC345](RC345_CANDIDATE_IT_EN.md) · 2026-12-26** — Raccolta automatica delle prove per le 17 verifiche aperte, focus delle miniature e controlli di identità tra repliche.
 
 **RC343–344 · 25 dicembre 2026** — La [CI 51810241777](https://github.com/desalvo/quorivio/actions/runs/51810241777) ha convalidato il trasporto privato e gli otto export nei container, inclusi i contenuti per ruolo e la pulizia dopo il download autenticato. La scansione dell’app ha segnalato 13 riscontri HIGH su pacchetti BusyBox e OpenSSL. Aggiornati entrambi gli stadi Alpine e i pacchetti Debian del converter, con scansioni bloccanti. Verificare le esecuzioni più recenti della PR e di main. Prontezza indipendente invariata all’85,25%.

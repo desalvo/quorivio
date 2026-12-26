@@ -36,7 +36,7 @@ class Candidate(unittest.TestCase):
         self.assertFalse(report['certifies_release'])
         self.assertEqual(len(report['gates']), 17)
         self.assertEqual(sum(map(len, rc.FACETS.values())), 50)
-        self.assertEqual(set(report['checks']), set().union(*rc.CHECKS.values()))
+        self.assertEqual(set(report['checks']), set().union(*rc.CHECKS.values(), *rc.SUBGATES.values()))
         self.assertEqual(report['required_jobs'], 14)
         self.assertEqual(len(report['artifacts']), 3)
 

@@ -21,6 +21,7 @@ from rc_operator_acceptance import OBJECTIVES
 from rc_gate_audit import LEDGER
 
 SCHEMA = 'quorivio-rc-operator-evidence-v1'
+PACKAGE_VERSION = json.loads((Path(__file__).resolve().parents[1] / 'package.json').read_text())['version']
 REQUIREMENTS = Path(__file__).resolve().parents[1] / 'docs/validation/RC136_OPERATOR_EVIDENCE_REQUIREMENTS_20261102.json'
 SHA = re.compile(r'[0-9a-f]{64}\Z')
 COMMIT = re.compile(r'[0-9a-f]{40}\Z')
@@ -73,7 +74,7 @@ def new_packet(commit: str, ledger_path: Path | None = None) -> dict:
     gates = expected_gates(ledger_path)
     return {
         'schema': SCHEMA,
-        'version': '0.1.0-dev',
+        'version': PACKAGE_VERSION,
         'release_commit': commit,
         'warning': 'UNREVIEWED TEMPLATE. Fill offline after external reviews; never store secrets or participant data.',
         'reviews': [
@@ -178,7 +179,7 @@ def verify_packet(directory: Path, ledger_path: Path | None = None,
         issues.append('reviews.json is missing or invalid: ' + str(exc))
         report['pending'] = list(expected)
         return report
-    if not isinstance(packet, dict) or packet.get('schema') != SCHEMA or packet.get('version') != '0.1.0-dev':
+    if not isinstance(packet, dict) or packet.get('schema') != SCHEMA or packet.get('version') != PACKAGE_VERSION:
         issues.append('packet schema/version mismatch')
         return report
     if not isinstance(packet.get('release_commit'), str) or not COMMIT.fullmatch(packet['release_commit']):

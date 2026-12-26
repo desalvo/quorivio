@@ -1,5 +1,7 @@
 # Quorivio 0.1.0-dev — RC293 — Compact visual manuals and product brochures
 
+**[Quorivio 0.1.0-rc.1](RC1_VIRTUAL_IT_EN.md)** · Virtual acceptance for 60 criteria. Stable release review remains separate.
+
 **[RC345](RC345_CANDIDATE_IT_EN.md) · 2026-12-26** — Automatic evidence for all 17 open reviews, thumbnail keyboard focus and cross-replica identity checks.
 
 **RC343–344 · 25 December 2026** — [Run 51810241777](https://github.com/desalvo/quorivio/actions/runs/51810241777) verified the private capture transport and all eight container exports, including authenticated role-specific slide content and cleanup. The app scan stopped on 13 HIGH findings across BusyBox and OpenSSL packages. Updated both Alpine stages and the converter's Debian packages, preserving blocking scans. Check the latest PR and main runs before use. The independent RC score remains 85.25%.

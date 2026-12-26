@@ -20,7 +20,7 @@
   },
   {
     "id": "Q-03",
-    "title": "Obtain commit-bound independent evidence for 17 partial gates before strict RC.",
+    "title": "Stable only: reconcile 17 independent reviews and 50 external evidence requirements.",
     "status": "blocked",
     "evidence": [
       "tools/rc_external_evidence.py",
@@ -47,10 +47,20 @@
   {
     "id": "Q-06",
     "title": "Collect the exact main candidate dossier and validate the private build after full CI.",
+    "status": "done",
+    "evidence": [
+      "https://github.com/desalvo/quorivio/commit/0e55f48e1e0af20b53c2e129deeaea9539eb4e61",
+      "https://github.com/desalvo/quorivio/actions/runs/51884594416",
+      "tools/rc_candidate.py"
+    ]
+  },
+  {
+    "id": "Q-07",
+    "title": "Verify the virtual RC for each candidate SHA against the completed main campaign.",
     "status": "in_progress",
     "evidence": [
-      "docs/RC345_CANDIDATE_IT_EN.md",
-      "tools/rc_candidate.py"
+      "docs/RC1_VIRTUAL_IT_EN.md",
+      "tools/rc_virtual.py"
     ]
   }
 ]

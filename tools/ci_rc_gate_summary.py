@@ -30,6 +30,10 @@ def render(report: dict) -> str:
     if not pending:rows.append('| All gates | accepted | Independent evidence required in matrix |')
     if report['missing_required_files']:
         rows+=['','**Missing required files:** '+', '.join(str(x) for x in report['missing_required_files'])]
+    if report.get('profile') == 'stable':
+        rows[0]='## Quorivio · independent stable release review'
+        rows[3]='**STABLE READY**' if report['release_candidate_ready'] else '**STABLE NOT READY**'
+        rows.insert(4,'Virtual RC is evaluated separately after full CI against the exact main commit.')
     return '\n'.join(rows)+'\n'
 
 

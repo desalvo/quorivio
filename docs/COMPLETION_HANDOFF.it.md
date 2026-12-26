@@ -1,5 +1,7 @@
 # RC293 — Passaggio manuali illustrati e brochure
 
+**[Quorivio 0.1.0-rc.1](RC1_VIRTUAL_IT_EN.md)** · Verifica virtuale su 60 criteri. Le verifiche indipendenti per la stabile restano separate.
+
 **Handoff RC302 (10/11/2026):** Nuovo publisher congiunto nativo per app e converter dopo RC301 merged `d18b14129afe8850b5df549213e5d56ba03a47b3`. Build AMD64/ARM64 native per entrambe, digest distinti, preflight converter prima dei tag dell'applicazione, tag converter SHA/latest uguali ai tag app. Conservata l'autorizzazione esplicita e l'ambiente production. La vecchia run 42897981990 ha pubblicato soltanto l'app. Vedi `docs/RC_CYCLE302_JOINT_DOCKER_HUB.it.md`. RC stretta ancora in attesa dei 17 collaudi esterni, **85,25%**.
 
 

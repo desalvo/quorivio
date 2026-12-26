@@ -2,19 +2,20 @@
   "schema_version": "1.0",
   "repository": "desalvo/quorivio",
   "work_branch": "main",
-  "baseline_source_commit": "bf4be79765cc5e0e19d2df008c6281868fc4a3d1",
+  "baseline_source_commit": "0e55f48e1e0af20b53c2e129deeaea9539eb4e61",
   "status": "active",
   "updated_at": "2026-12-26",
   "last_agent": "ChatGPT",
-  "summary": "RC345 restores thumbnail menu focus, checks touch and keyboard geometry, exercises reset and MFA across replicas, and automates technical evidence for 17 partial gates plus private attachment intake.",
+  "summary": "0.1.0-rc.1 separates virtual RC acceptance from independent stable approval. Verify all 60 gates against 72 exact Actions steps, 14 jobs and three archives on the containing commit.",
   "progress_percent": 85.25,
-  "progress_basis": "Independent readiness per RC341 docs (43 accepted, 17 partial).",
-  "ci_status": "PR #59 merged. Full main run 51813187078 passed both image scans and 14 jobs including summary on bf4be79765cc. Local RC345 Chromium, PostgreSQL, TLS mail and two-replica tests passed, with 1,280 Node tests green.",
+  "progress_basis": "Stable weighted matrix only, 43/60 accepted. Virtual RC is calculated separately for each exact main push by tools/rc_virtual.py.",
+  "ci_status": "Baseline 0e55f48 passed full CI 51884594416. RC1 compiled locally and passed 1,280 Node tests and 42 focused checks. No completion is inferred for the containing commit until its own full campaign and preflight pass.",
   "evidence": [
-    "https://github.com/desalvo/quorivio/commit/bf4be79765cc5e0e19d2df008c6281868fc4a3d1",
-    "https://github.com/desalvo/quorivio/actions/runs/51813187078"
+    "https://github.com/desalvo/quorivio/commit/0e55f48e1e0af20b53c2e129deeaea9539eb4e61",
+    "https://github.com/desalvo/quorivio/actions/runs/51884594416"
   ],
   "detail_paths": [
+    "docs/RC1_VIRTUAL_IT_EN.md",
     "docs/RC345_CANDIDATE_IT_EN.md",
     "docs/RC341_VISUAL_EXPORT_RUNTIME_GATE_IT_EN.md",
     "docs/DEVELOPMENT_STATUS.md",

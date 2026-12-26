@@ -1,3 +1,5 @@
+**[Quorivio 0.1.0-rc.1](docs/RC1_VIRTUAL_IT_EN.md)** · Virtual acceptance for 60 criteria. Stable release review remains separate.
+
 > **RC333 — Redesigned promotional brochure (13 November 2026):** [Italian PDF, six A4 portrait pages](docs/brochures/quorivio-brochure-it.pdf) · [English PDF, six A4 portrait pages](docs/brochures/quorivio-brochure-en.pdf). Both replicate the six-panel visual concept and are also available from the web application. [Editorial handoff](docs/RC333_BROCHURE_MOCK_A4.en.md).
 
 **RC315 operator evidence:** Initialize a commit-bound technical test record with `python3 tools/rc_operator_acceptance.py --init-evidence /tmp/quorivio-rc-evidence/record.json --commit <40-character-commit-SHA>`, then validate with `--verify-evidence` using the same SHA. Artifacts must have safe relative paths and SHA256 checksums. Technical tests do not replace independent GDPR, AGID, security or accessibility approval.
@@ -40,7 +42,7 @@
 
 > **RC259 — Self-updating standalone Kubernetes wizard.** `python3 k8s_wizard.py --version` reports the installed version. Every operational command checks official GitHub `desalvo/quorivio`, atomically updates the single file and re-executes with original arguments. Explicit `--no-self-update` permits air-gapped operation; no repository checkout is required. [RC259 release notes](docs/RC_CYCLE259_WIZARD_GITHUB_AUTOUPDATE_AND_PPTX_CI.en.md).
 
-# Quorivio 0.1.0-dev
+# Quorivio 0.1.0-rc.1
 
 > **RC220:** RC219 is the last full-green CI baseline (run `42197607753`). RC220 adds the **Server configuration → Isolated PDF/PowerPoint converter** administrator panel and separate linked-results source title/answers. See `docs/RC_CYCLE220_PDF_WORKER_AND_LINKED_RESULTS.en.md`. Full RC220 CI remains pending.
 
@@ -67,7 +69,7 @@ After green CI 40192172978 (quality, container build and publication), this batc
 
 > **Latest development cycle (2026-10-22):** Transactional session page ordering and definition-only page duplication are implemented in source. See `docs/PAGE_SEQUENCE.en.md` / `docs/PAGE_SEQUENCE.it.md`. Local unit tests passed; browser/PostgreSQL integration and production validation remain pending. Functional estimate **80%**, readiness **35%**.
 
-# Quorivio — 0.1.0-dev
+# Quorivio — 0.1.0-rc.1
 
 **Author:** Alessandro De Salvo <braket71@gmail.com>  
 **Source:** https://github.com/desalvo/quorivio  
