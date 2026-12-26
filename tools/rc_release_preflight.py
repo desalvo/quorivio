@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Separate virtual RC and stable acceptance. Default to the independent gate."""
+"""Separate software, virtual RC and production acceptance. Default to the independent gate."""
 from __future__ import annotations
 import argparse
 import json
@@ -59,7 +59,8 @@ def main() -> int:
     parser.add_argument('--evidence-dir', type=Path,
                         help='private external-review packet directory (not stored in Git)')
     parser.add_argument('--commit', help='exact reviewed 40-character commit SHA')
-    parser.add_argument('--profile', choices=('stable','virtual-rc'), default='stable')
+    parser.add_argument('--profile', choices=('stable','production','virtual-rc','software-stable'), default='stable')
+    parser.add_argument('--software-dir', type=Path, help='trusted recovery.json, manuals.zip and dr.zip')
     source=parser.add_mutually_exclusive_group()
     source.add_argument('--run', type=int, help='completed GitHub Actions main push run ID')
     source.add_argument('--trusted-actions-export', type=Path,
@@ -68,20 +69,32 @@ def main() -> int:
     evidence_dir = args.evidence_dir or (Path(os.environ['QUORIVIO_RC_EVIDENCE_DIR'])
                       if os.environ.get('QUORIVIO_RC_EVIDENCE_DIR') else None)
     expected_commit = args.commit or os.environ.get('GITHUB_SHA')
-    if args.profile == 'virtual-rc':
+    if args.profile in ('virtual-rc','software-stable'):
         if not expected_commit or not (args.run or args.trusted_actions_export):
-            parser.error('virtual-rc requires --commit and --run or --trusted-actions-export')
+            parser.error('selected profile requires --commit and --run or --trusted-actions-export')
     elif args.run is not None or args.trusted_actions_export:
-        parser.error('Actions evidence is only valid for --profile virtual-rc')
+        parser.error('Actions evidence requires virtual-rc or software-stable')
     elif args.strict and (evidence_dir is None or not expected_commit):
         parser.error('--strict requires evidence dir and reviewed commit (or QUORIVIO_RC_EVIDENCE_DIR and GITHUB_SHA)')
+    if bool(args.software_dir) != (args.profile == 'software-stable' and bool(args.trusted_actions_export)):
+        parser.error('--software-dir is required exclusively for offline software-stable replay')
     report=preflight(evidence_dir=evidence_dir, release_commit=expected_commit)
-    if args.profile == 'virtual-rc':
+    if args.profile in ('virtual-rc','software-stable'):
         from rc_virtual import verify
         try:
             report=verify(expected_commit, args.run, args.trusted_actions_export, report)
         except (ValueError, KeyError, TypeError, OSError) as exc:
             parser.error(f'virtual RC verification failed: {exc}')
+        if args.profile == 'software-stable':
+            from software_stable import qualify, live_results
+            import subprocess
+            from zipfile import BadZipFile
+            try:
+                report=qualify(report, args.software_dir) if args.software_dir else live_results(report)
+            except (ValueError, KeyError, TypeError, OSError, BadZipFile, RuntimeError, subprocess.SubprocessError) as exc:
+                parser.error(f'software verification failed: {exc}')
+    elif args.profile == 'production':
+        report['profile']='production'
     rendered=json.dumps(report,indent=2,ensure_ascii=False)
     print(rendered)
     if args.output:

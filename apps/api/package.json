@@ -1,6 +1,6 @@
 {
   "name": "@quorivio/api",
-  "version": "0.1.0-rc.2",
+  "version": "0.1.0",
   "type": "module",
   "scripts": {
     "dev": "tsx watch src/server.ts",

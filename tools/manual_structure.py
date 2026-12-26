@@ -13,7 +13,7 @@ def check_manual(pdf, lang, version):
     require(key(catalog, 'MarkInfo/Marked') == ('bool', 'true'), 'unmarked PDF')
     require(key(catalog, 'Lang')[1] == lang and pdf.metadata['title'], 'language or title')
     cover = pdf[0].get_text()
-    require(version in cover and 'Build RC293' not in cover and
+    require(re.search(r'(?<![\w.+-])' + re.escape(version) + r'(?![\w.+-])', cover) and 'Build RC293' not in cover and
             ('Edizione del manuale' if lang == 'it' else 'Manual edition') in cover, 'edition')
     kind, ref = key(catalog, 'StructTreeRoot')
     require(kind == 'xref', 'missing structure tree')

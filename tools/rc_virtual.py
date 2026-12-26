@@ -11,7 +11,7 @@ from rc_external_evidence import FACETS, PACKAGE_VERSION
 from rc_gate_audit import ROOT, LEDGER
 
 PROFILE = 'virtual-rc'
-VERSION = '0.1.0-rc.2'
+VERSION = '0.1.0'
 
 
 def verify_contract():
@@ -32,7 +32,7 @@ def verify_contract():
         package = json.loads((ROOT / name / 'package.json').read_text())
         require(package['version'] == lock['packages'][name]['version'] == VERSION, 'workspace version mismatch')
     chart = (ROOT / 'helm/quorivio/Chart.yaml').read_text()
-    require(f'appVersion: "{VERSION}"' in chart and f'version: {VERSION}' in chart
+    require(f'appVersion: "{VERSION}"' in chart.splitlines() and f'version: {VERSION}' in chart.splitlines()
             and f'className="version">{VERSION}</span>' in (ROOT / 'apps/web/src/main.tsx').read_text(),
             'Helm or runtime version mismatch')
     return ledger, mapping

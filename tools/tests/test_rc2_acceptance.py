@@ -1,5 +1,6 @@
 """Regression checks for the RC1 findings and the scope of owner approval."""
 import unittest
+import json
 from pathlib import Path
 import sys
 import fitz
@@ -14,8 +15,10 @@ from rc_release_preflight import preflight
 class CandidateReview(unittest.TestCase):
     def test_owner_decision_is_versioned_and_cannot_supply_external_results(self):
         report = preflight()
-        decision = report['maintainer_review']
-        self.assertEqual(decision['version'], PACKAGE_VERSION)
+        decision = json.loads((ROOT / 'docs/validation/RC2_OWNER_REVIEW.json').read_text())
+        self.assertEqual(decision['version'], '0.1.0-rc.2')
+        self.assertIsNone(report['maintainer_review'])
+        self.assertNotEqual(decision['version'], PACKAGE_VERSION)
         self.assertEqual(decision['decision'], 'approved')
         self.assertCountEqual(decision['reviews'], FACETS.keys())
         self.assertFalse(decision['external_measurements_attested'])

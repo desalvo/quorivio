@@ -237,6 +237,9 @@ def main():
         if args.browser:
             from ci_recovery_browser import recover
             result['browser']=asyncio.run(recover(restarted,FRONT,A,B,HEADERS,email,new))
+        result['version'] = json.loads((ROOT / 'package.json').read_text())['version']
+        if os.getenv('GITHUB_ACTIONS') == 'true':
+            result['workflow_run'] = f"https://github.com/{os.environ['GITHUB_REPOSITORY']}/actions/runs/{os.environ['GITHUB_RUN_ID']}"
         result['database_mode'] = 'PG_BIN' if os.getenv('PG_BIN') else 'postgres:18-alpine'
         result['node']=subprocess.check_output(['node','--version'],text=True).strip()
         result['aiohttp']=aiohttp.__version__

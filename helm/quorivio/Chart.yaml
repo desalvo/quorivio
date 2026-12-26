@@ -2,5 +2,5 @@ apiVersion: v2
 name: quorivio
 description: Quorivio Helm deployment (external PostgreSQL required)
 type: application
-version: 0.1.0-rc.2
-appVersion: "0.1.0-rc.2"
+version: 0.1.0
+appVersion: "0.1.0"

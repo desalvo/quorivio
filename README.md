@@ -1,3 +1,5 @@
+**[Quorivio 0.1.0](docs/SOFTWARE_010_IT_EN.md)** · Software and production are assessed separately. Check the report for the exact commit.
+
 **[Quorivio 0.1.0-rc.2](docs/RC2_REVIEW_IT_EN.md)** · Accessible controls and tagged manuals. The owner approved all 17 reviews. External evidence for stable remains separate. [Stable checks and crash recovery](docs/STABLE_LAB_IT_EN.md).
 
 > **RC333 — Redesigned promotional brochure (13 November 2026):** [Italian PDF, six A4 portrait pages](docs/brochures/quorivio-brochure-it.pdf) · [English PDF, six A4 portrait pages](docs/brochures/quorivio-brochure-en.pdf). Both replicate the six-panel visual concept and are also available from the web application. [Editorial handoff](docs/RC333_BROCHURE_MOCK_A4.en.md).

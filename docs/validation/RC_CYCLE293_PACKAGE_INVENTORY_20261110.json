@@ -1,7 +1,7 @@
 {
   "version": "0.1.0-dev",
   "cycle": 293,
-  "file_count_excluding_manifest": 2705,
+  "file_count_excluding_manifest": 2709,
   "files_sha256_hex_groups": {
     ".dockerignore": [
       "91355ab0",
@@ -84,24 +84,24 @@
       "50e900cc"
     ],
     ".handoff/history.jsonl": [
-      "f57dab6b",
-      "bc5b7523",
-      "36574e94",
-      "d1748378",
-      "4760e59e",
-      "289743cd",
-      "1f11de63",
-      "db15f422"
+      "834e3150",
+      "1825b6e8",
+      "03bb69dc",
+      "f0c5854c",
+      "eb2fe3b4",
+      "78f41a9b",
+      "9abd3c70",
+      "49fb5934"
     ],
     ".handoff/state.json": [
-      "8dbe444b",
-      "cd05c968",
-      "101fbf3a",
-      "4560577f",
-      "d2d7d38c",
-      "c21ac2de",
-      "bc9607f2",
-      "8a516d26"
+      "4d4fec03",
+      "702433ca",
+      "9f676d4f",
+      "bbfa5668",
+      "2a0f61a6",
+      "748f0d7f",
+      "25134567",
+      "5362d045"
     ],
     ".handoff/state.schema.json": [
       "bc456ccc",
@@ -114,14 +114,14 @@
       "5642496c"
     ],
     ".handoff/tasks.json": [
-      "319c9809",
-      "675602c0",
-      "c7936572",
-      "3d7baafe",
-      "c3b0f826",
-      "3a0ec6d0",
-      "c6ac9234",
-      "6069b87f"
+      "86b754ad",
+      "fb28a22b",
+      "809b252f",
+      "75976076",
+      "1c21babe",
+      "2c722df6",
+      "8034d950",
+      "d1046d92"
     ],
     ".handoff/validate.py": [
       "c12a1188",
@@ -184,14 +184,14 @@
       "c402fa4e"
     ],
     "HANDOFF.md": [
-      "94ae95ac",
-      "0a202ff9",
-      "d3ad999a",
-      "f3934980",
-      "ad2b2d31",
-      "b56a1685",
-      "cea9607e",
-      "6dc37b7e"
+      "95b3e369",
+      "c71988e0",
+      "67d1f7b7",
+      "07ee5400",
+      "c68cab90",
+      "5c062f1a",
+      "8a3c2e94",
+      "82ddbfb5"
     ],
     "LICENSE": [
       "73c273b1",
@@ -204,34 +204,34 @@
       "59abfd73"
     ],
     "README.it.md": [
-      "7748000a",
-      "42df64d0",
-      "ee9e8023",
-      "85f22824",
-      "24b14e65",
-      "d8f2708d",
-      "48a063f2",
-      "17b819fe"
+      "099dd275",
+      "0d832ce9",
+      "43f4f171",
+      "7947e231",
+      "6f251e2b",
+      "9971a48f",
+      "7d24bb60",
+      "69a4eedf"
     ],
     "README.md": [
-      "e0a18c2d",
-      "38f880ba",
-      "da050955",
-      "12b2b528",
-      "9ade609e",
-      "000ff236",
-      "d171b0a9",
-      "c48db79f"
+      "5557b149",
+      "bf927525",
+      "828cf935",
+      "a8d45f77",
+      "0bbfe451",
+      "779d3f11",
+      "2b910aa8",
+      "2aa106ff"
     ],
     "apps/api/package.json": [
-      "9299e2ca",
-      "9bcd2716",
-      "ce239457",
-      "43379e87",
-      "49f6f006",
-      "34e2faca",
-      "d269cb35",
-      "3b3d3efc"
+      "c4cc1623",
+      "a3b53175",
+      "f00670b9",
+      "1ff31843",
+      "2f004d5a",
+      "bd3430b3",
+      "87e8127f",
+      "596b7771"
     ],
     "apps/api/src/api-rate-policy.ts": [
       "c2d3f197",
@@ -1803,6 +1803,16 @@
       "33549304",
       "e4654cf4"
     ],
+    "apps/api/test/software-providers.test.ts": [
+      "e2c4a8d8",
+      "0d433f83",
+      "42d384be",
+      "25c64068",
+      "3fc88de2",
+      "75c27129",
+      "8dc349e7",
+      "f6a30121"
+    ],
     "apps/api/test/stream-upload.test.ts": [
       "ee0e2277",
       "e5039a03",
@@ -2034,14 +2044,14 @@
       "da3c6e30"
     ],
     "apps/web/package.json": [
-      "25051aa3",
-      "bb819851",
-      "5dd3d740",
-      "d319e2be",
-      "ccc94f41",
-      "f1070063",
-      "3ba9b571",
-      "b57e0355"
+      "06e34a0b",
+      "46363890",
+      "18430115",
+      "d591c61f",
+      "4243ac58",
+      "37d2009b",
+      "1333f9a2",
+      "ffd9fe36"
     ],
     "apps/web/public/docs/assets/quorivio-icon.svg": [
       "7eeffa70",
@@ -2094,64 +2104,64 @@
       "5605673c"
     ],
     "apps/web/public/docs/manuals/admin-guide.en.pdf": [
-      "fca14775",
-      "42e87466",
-      "04fa0687",
-      "e896c10c",
-      "b3536aaa",
-      "a4bfd64c",
-      "dd8605dd",
-      "110517de"
+      "4781be23",
+      "f2ffabad",
+      "c3a19489",
+      "c71fe4ee",
+      "f98cc9ef",
+      "ca333b36",
+      "e9fd6698",
+      "e597b565"
     ],
     "apps/web/public/docs/manuals/admin-guide.it.pdf": [
-      "da772eab",
-      "b37748d6",
-      "1ff96c39",
-      "7576d09e",
-      "2ddcb981",
-      "1da992ee",
-      "64d093e9",
-      "a720eae0"
+      "9e261212",
+      "db56ccdf",
+      "35160407",
+      "b0481cb4",
+      "f60ebf50",
+      "a01b5c55",
+      "250442e6",
+      "3c87c6f0"
     ],
     "apps/web/public/docs/manuals/presenter-guide.en.pdf": [
-      "941bf546",
-      "c79fd5c4",
-      "372a90fb",
-      "785a906d",
-      "e069e8fa",
-      "ddac03aa",
-      "d68484f0",
-      "30fab97c"
+      "7679dd5a",
+      "2ab531c9",
+      "1a7e9a00",
+      "7fb3d91b",
+      "10cb4aff",
+      "32140c70",
+      "7e352e9a",
+      "2a8befd9"
     ],
     "apps/web/public/docs/manuals/presenter-guide.it.pdf": [
-      "71db0e33",
-      "7b96e9dc",
-      "903361c1",
-      "c20d3466",
-      "f8d671ca",
-      "66631ecf",
-      "9d1a2dff",
-      "e664e04a"
+      "90c864a1",
+      "d9793a84",
+      "8ace056f",
+      "3ce2e7ef",
+      "b44f742b",
+      "a5b04d09",
+      "72247cef",
+      "631db97d"
     ],
     "apps/web/public/docs/manuals/user-guide.en.pdf": [
-      "9be2735a",
-      "1ba04637",
-      "3545f8d3",
-      "fd120031",
-      "61d76242",
-      "e40d30aa",
-      "c7177b2c",
-      "2b6fe80b"
+      "fa455e40",
+      "26f25327",
+      "2a761aac",
+      "7d9d3e50",
+      "a6b8fb18",
+      "3e0ee27b",
+      "5b84061c",
+      "e3c8c327"
     ],
     "apps/web/public/docs/manuals/user-guide.it.pdf": [
-      "6427692c",
-      "2fdf7b74",
-      "7b76de79",
-      "9c0bc6ec",
-      "30c9cd59",
-      "567f6798",
-      "7c5587bc",
-      "ab2dd633"
+      "82402861",
+      "b15cdc9c",
+      "bb38cafa",
+      "64faddec",
+      "f1f1ad02",
+      "22d9417e",
+      "632f3fcc",
+      "cdf0aba2"
     ],
     "apps/web/public/editor-alpine-atmosphere.webp": [
       "93c7fb6b",
@@ -2434,14 +2444,14 @@
       "54a62e5d"
     ],
     "apps/web/src/main.tsx": [
-      "9eb4bd76",
-      "eab187ec",
-      "1b1632e1",
-      "ac36e232",
-      "1108b410",
-      "f5ce865b",
-      "a701938f",
-      "a98116ef"
+      "61e2ae98",
+      "1ab44883",
+      "3f9c1f0a",
+      "d69eba16",
+      "981c2f09",
+      "f9568216",
+      "a6e7ea1c",
+      "4af8c5b1"
     ],
     "apps/web/src/main.tsx.orig": [
       "9230e5a3",
@@ -4854,24 +4864,24 @@
       "949f2c92"
     ],
     "docs/COMPLETION_HANDOFF.it.md": [
-      "83cd14cb",
-      "f545bb11",
-      "7c645825",
-      "bb4723ff",
-      "9f25fc6d",
-      "678d2738",
-      "2c6b2a11",
-      "d328e6da"
+      "fa814ff2",
+      "37bd9d4e",
+      "4fb179bb",
+      "50645974",
+      "a48c3cbf",
+      "5b2d1778",
+      "a3c2325e",
+      "506ae408"
     ],
     "docs/COMPLETION_HANDOFF.md": [
-      "2dcb96cb",
-      "24d1a0b6",
-      "4292a7ca",
-      "240059f6",
-      "027aa57e",
-      "0cee46cf",
-      "134c2595",
-      "fa2fc085"
+      "28cca914",
+      "9ea731c6",
+      "6a7d6c0b",
+      "19e09db4",
+      "836048e9",
+      "549104d7",
+      "f6767232",
+      "2135b328"
     ],
     "docs/CONVERSION_ATOMIC_PUBLISH.en.md": [
       "20d0f241",
@@ -4934,24 +4944,24 @@
       "455a0f27"
     ],
     "docs/DEVELOPMENT_STATUS.it.md": [
-      "48d51b97",
-      "180ea90f",
-      "043b3f70",
-      "ab6f7b5b",
-      "2fa363d3",
-      "74e92c5b",
-      "8fe9cc68",
-      "fde8cb43"
+      "6f7e9208",
+      "56f5accd",
+      "b25526d2",
+      "0aabc443",
+      "baee2052",
+      "dba3e4a4",
+      "5d7ba28f",
+      "db0f52f3"
     ],
     "docs/DEVELOPMENT_STATUS.md": [
-      "1ffbdaed",
-      "38504919",
-      "8e3c5e61",
-      "4a5aadba",
-      "7c83bc6e",
-      "a2519385",
-      "8631729c",
-      "de8b8fe8"
+      "10b9fc43",
+      "d081d2eb",
+      "d0ec1e8f",
+      "4e337d80",
+      "3c339fee",
+      "5547d538",
+      "d434204d",
+      "595d36dd"
     ],
     "docs/DISTRIBUTED_AUTH.en.md": [
       "0353d15d",
@@ -12703,6 +12713,16 @@
       "fd23553a",
       "13a50b21"
     ],
+    "docs/SOFTWARE_010_IT_EN.md": [
+      "73bec41d",
+      "414956fc",
+      "eee76eaf",
+      "a5d81d02",
+      "8e138625",
+      "50981bcc",
+      "291e3a31",
+      "1f07075a"
+    ],
     "docs/STABLE_LAB_IT_EN.md": [
       "22120363",
       "08e28802",
@@ -13774,64 +13794,64 @@
       "c39730f6"
     ],
     "docs/manuals/admin-guide.en.pdf": [
-      "fca14775",
-      "42e87466",
-      "04fa0687",
-      "e896c10c",
-      "b3536aaa",
-      "a4bfd64c",
-      "dd8605dd",
-      "110517de"
+      "4781be23",
+      "f2ffabad",
+      "c3a19489",
+      "c71fe4ee",
+      "f98cc9ef",
+      "ca333b36",
+      "e9fd6698",
+      "e597b565"
     ],
     "docs/manuals/admin-guide.it.pdf": [
-      "da772eab",
-      "b37748d6",
-      "1ff96c39",
-      "7576d09e",
-      "2ddcb981",
-      "1da992ee",
-      "64d093e9",
-      "a720eae0"
+      "9e261212",
+      "db56ccdf",
+      "35160407",
+      "b0481cb4",
+      "f60ebf50",
+      "a01b5c55",
+      "250442e6",
+      "3c87c6f0"
     ],
     "docs/manuals/presenter-guide.en.pdf": [
-      "941bf546",
-      "c79fd5c4",
-      "372a90fb",
-      "785a906d",
-      "e069e8fa",
-      "ddac03aa",
-      "d68484f0",
-      "30fab97c"
+      "7679dd5a",
+      "2ab531c9",
+      "1a7e9a00",
+      "7fb3d91b",
+      "10cb4aff",
+      "32140c70",
+      "7e352e9a",
+      "2a8befd9"
     ],
     "docs/manuals/presenter-guide.it.pdf": [
-      "71db0e33",
-      "7b96e9dc",
-      "903361c1",
-      "c20d3466",
-      "f8d671ca",
-      "66631ecf",
-      "9d1a2dff",
-      "e664e04a"
+      "90c864a1",
+      "d9793a84",
+      "8ace056f",
+      "3ce2e7ef",
+      "b44f742b",
+      "a5b04d09",
+      "72247cef",
+      "631db97d"
     ],
     "docs/manuals/user-guide.en.pdf": [
-      "9be2735a",
-      "1ba04637",
-      "3545f8d3",
-      "fd120031",
-      "61d76242",
-      "e40d30aa",
-      "c7177b2c",
-      "2b6fe80b"
+      "fa455e40",
+      "26f25327",
+      "2a761aac",
+      "7d9d3e50",
+      "a6b8fb18",
+      "3e0ee27b",
+      "5b84061c",
+      "e3c8c327"
     ],
     "docs/manuals/user-guide.it.pdf": [
-      "6427692c",
-      "2fdf7b74",
-      "7b76de79",
-      "9c0bc6ec",
-      "30c9cd59",
-      "567f6798",
-      "7c5587bc",
-      "ab2dd633"
+      "82402861",
+      "b15cdc9c",
+      "bb38cafa",
+      "64faddec",
+      "f1f1ad02",
+      "22d9417e",
+      "632f3fcc",
+      "cdf0aba2"
     ],
     "docs/validation/RC127_LOCAL_TEST_EVIDENCE_20261102.json": [
       "30969465",
@@ -17754,14 +17774,14 @@
       "37f7e5cc"
     ],
     "helm/quorivio/Chart.yaml": [
-      "9887202c",
-      "250401f0",
-      "9768ec14",
-      "1d23c08b",
-      "92e12e1b",
-      "74b314ca",
-      "aaa9f1d8",
-      "b61f7cfc"
+      "0620012e",
+      "d66c4b52",
+      "ee490366",
+      "b43e382b",
+      "7db0f30c",
+      "b934a211",
+      "379a4f6e",
+      "d87a7be8"
     ],
     "helm/quorivio/templates/assets-pvc.yaml": [
       "450f9150",
@@ -17844,24 +17864,24 @@
       "f22cbb48"
     ],
     "package-lock.json": [
-      "1cd0ff87",
-      "a28637af",
-      "5ef954cd",
-      "bead0f4e",
-      "62b22ac6",
-      "71f3cb72",
-      "3757551f",
-      "ad67bacd"
+      "eb4fc76f",
+      "de018893",
+      "cda30977",
+      "1ec1609d",
+      "8bb87fc2",
+      "3045e9c9",
+      "a8401c78",
+      "75125d85"
     ],
     "package.json": [
-      "9cc0266c",
-      "2dec917d",
-      "4366eb73",
-      "d99b05f0",
-      "8ba3938f",
-      "fdc53a3a",
-      "23c69001",
-      "1185ee0e"
+      "443b465c",
+      "bda87f3c",
+      "8c343342",
+      "28dde75e",
+      "b4f87408",
+      "2bd1fc30",
+      "97295819",
+      "2cc8464d"
     ],
     "tools/aggregate_load_500.py": [
       "62b45082",
@@ -19114,14 +19134,14 @@
       "3d78c2c0"
     ],
     "tools/ci_stable_recovery.py": [
-      "a2e54d24",
-      "3c2608c1",
-      "d2908ba1",
-      "79c4f54c",
-      "216d7e36",
-      "7747f79f",
-      "1d210b29",
-      "397493b2"
+      "2c13f4f0",
+      "119cdc34",
+      "b42160aa",
+      "a9e3d578",
+      "2cec2821",
+      "c0640c03",
+      "f36372b3",
+      "7685d2fe"
     ],
     "tools/ci_timed_widgets_postgres.py": [
       "c8cd5504",
@@ -19364,14 +19384,14 @@
       "b77761a5"
     ],
     "tools/manual_structure.py": [
-      "8f84d6a7",
-      "e8a788d4",
-      "81e4d3f8",
-      "32567d32",
-      "9a403bd9",
-      "975bd668",
-      "040f7a52",
-      "50ea35e0"
+      "f730364f",
+      "b0c2ed4f",
+      "f77ef8c5",
+      "ad0239e8",
+      "8463305a",
+      "6b4e1451",
+      "48b89e3d",
+      "dfe3fe13"
     ],
     "tools/manual_visual_assets.py": [
       "b1224d60",
@@ -19554,24 +19574,24 @@
       "7e097876"
     ],
     "tools/rc_release_preflight.py": [
-      "2de0035d",
-      "a22614ba",
-      "498f4725",
-      "6cc29c29",
-      "de2aa556",
-      "986ea7e3",
-      "2b391d3d",
-      "988d0643"
+      "69c1213e",
+      "f4160530",
+      "30299222",
+      "2c27140b",
+      "25014df9",
+      "168ef52b",
+      "1c728ec8",
+      "8eaf2520"
     ],
     "tools/rc_virtual.py": [
-      "336cb055",
-      "2af90d29",
-      "56ba3716",
-      "80b7665e",
-      "24ecf099",
-      "805bdfdf",
-      "2ed62dd0",
-      "c81a63d9"
+      "4af0576b",
+      "21692119",
+      "e24120aa",
+      "65fd41f2",
+      "07646c96",
+      "c58ad3bb",
+      "a9f47fdb",
+      "4d5d46dc"
     ],
     "tools/recover_conversion_lock.py": [
       "a40810c0",
@@ -19612,6 +19632,16 @@
       "7da81b1e",
       "e602a887",
       "c7fade13"
+    ],
+    "tools/software_stable.py": [
+      "3d5aeda7",
+      "bb45c98d",
+      "427a1953",
+      "024bf4e5",
+      "925e275e",
+      "bc4a4e71",
+      "f59aeb51",
+      "6bab01a0"
     ],
     "tools/stage_verified_manuals.sh": [
       "33697dd5",
@@ -22594,14 +22624,14 @@
       "000dd15f"
     ],
     "tools/tests/test_rc2_acceptance.py": [
-      "6ef5af55",
-      "67509e84",
-      "8b9472f3",
-      "d7068704",
-      "f40a9212",
-      "a5927df4",
-      "7eeb4ec4",
-      "5abe2f0b"
+      "3c4ff009",
+      "ab6b8bc1",
+      "0816b0b4",
+      "fa65ee83",
+      "297b5318",
+      "9d79af60",
+      "d2b29e0b",
+      "f08dcbaa"
     ],
     "tools/tests/test_rc300_image_archive_guard.py": [
       "c79e9b8e",
@@ -24062,6 +24092,16 @@
       "3181882b",
       "e89c97c0",
       "12a2f9a7"
+    ],
+    "tools/tests/test_software_stable.py": [
+      "27ef3e7b",
+      "48fd506b",
+      "6be338a7",
+      "bf6a7931",
+      "89d40f10",
+      "97eb251a",
+      "84871bd5",
+      "aa4a0ffd"
     ],
     "tools/tests/test_stable_contrast.py": [
       "99a131c3",

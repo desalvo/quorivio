@@ -1,5 +1,7 @@
 # Quorivio 0.1.0-dev — RC293 — Manuali visuali compatti e brochure
 
+**[Quorivio 0.1.0](SOFTWARE_010_IT_EN.md)** · Qualifica software e produzione separate. Per lo stato verificare il rapporto del commit esatto.
+
 **[Quorivio 0.1.0-rc.2](RC2_REVIEW_IT_EN.md)** · Comandi accessibili e manuali con tag. Il responsabile ha approvato i 17 riesami. Le evidenze esterne per la stabile restano separate. [Prove verso la stabile e recupero dopo un guasto](STABLE_LAB_IT_EN.md).
 
 **[RC345](RC345_CANDIDATE_IT_EN.md) · 2026-12-26** — Raccolta automatica delle prove per le 17 verifiche aperte, focus delle miniature e controlli di identità tra repliche.

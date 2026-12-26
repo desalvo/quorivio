@@ -1,5 +1,7 @@
 # RC293 — Illustrated documentation and brochures handoff
 
+**[Quorivio 0.1.0](SOFTWARE_010_IT_EN.md)** · Software and production are assessed separately. Check the report for the exact commit.
+
 **[Quorivio 0.1.0-rc.2](RC2_REVIEW_IT_EN.md)** · Accessible controls and tagged manuals. The owner approved all 17 reviews. External evidence for stable remains separate. [Stable checks and crash recovery](STABLE_LAB_IT_EN.md).
 
 **RC302 handoff (2026-11-10):** New paired app/converter native Docker Hub publisher built on RC301 merged SHA `d18b14129afe8850b5df549213e5d56ba03a47b3`. Build both architectures natively for both images, upload distinct per-architecture digests, check converter manifests before moving app tags, and publish matching SHA/latest converter tags after app manifests. Manual and explicit-commit paths retain production environment and consent. Do not mistake app-only run 42897981990 for converter publication. See `docs/RC_CYCLE302_JOINT_DOCKER_HUB.en.md`. Strict RC external 17 gates remain pending, **85.25%**.

@@ -1,3 +1,5 @@
+**[Quorivio 0.1.0](docs/SOFTWARE_010_IT_EN.md)** · Qualifica software e produzione separate. Per lo stato verificare il rapporto del commit esatto.
+
 **[Quorivio 0.1.0-rc.2](docs/RC2_REVIEW_IT_EN.md)** · Comandi accessibili e manuali con tag. Il responsabile ha approvato i 17 riesami. Le evidenze esterne per la stabile restano separate. [Prove verso la stabile e recupero dopo un guasto](docs/STABLE_LAB_IT_EN.md).
 
 > **RC333 — Brochure promozionali ridisegnate (13 novembre 2026):** [PDF italiano, sei pagine A4 verticali](docs/brochures/quorivio-brochure-it.pdf) · [PDF inglese, sei pagine A4 verticali](docs/brochures/quorivio-brochure-en.pdf). Impaginazione fedele al mock a sei pannelli, disponibili anche nell'applicazione. [Handoff editoriale](docs/RC333_BROCHURE_MOCK_A4.it.md).
