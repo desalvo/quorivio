@@ -1,4 +1,4 @@
-**[Quorivio 0.1.0-rc.1](docs/RC1_VIRTUAL_IT_EN.md)** · Verifica virtuale su 60 criteri. Le verifiche indipendenti per la stabile restano separate.
+**[Quorivio 0.1.0-rc.2](docs/RC2_REVIEW_IT_EN.md)** · Comandi accessibili e manuali con tag. Il responsabile ha approvato i 17 riesami. Le evidenze esterne per la stabile restano separate.
 
 > **RC333 — Brochure promozionali ridisegnate (13 novembre 2026):** [PDF italiano, sei pagine A4 verticali](docs/brochures/quorivio-brochure-it.pdf) · [PDF inglese, sei pagine A4 verticali](docs/brochures/quorivio-brochure-en.pdf). Impaginazione fedele al mock a sei pannelli, disponibili anche nell'applicazione. [Handoff editoriale](docs/RC333_BROCHURE_MOCK_A4.it.md).
 
@@ -36,7 +36,7 @@
 
 > **RC259 — Wizard Kubernetes standalone auto-aggiornante.** `python3 k8s_wizard.py --version` mostra la versione installata; ogni comando operativo controlla l’ultima versione su GitHub `desalvo/quorivio`, aggiorna atomicamente lo script e riavvia automaticamente gli argomenti originali. `--no-self-update` abilita esplicitamente la manutenzione offline. Non serve il repository. Dettagli: [`docs/RC_CYCLE259_WIZARD_GITHUB_AUTOUPDATE_AND_PPTX_CI.it.md`](docs/RC_CYCLE259_WIZARD_GITHUB_AUTOUPDATE_AND_PPTX_CI.it.md).
 
-# Quorivio 0.1.0-rc.1
+# Quorivio 0.1.0-rc.2
 
 > **RC220:** La RC219 è la baseline full CI verde (run `42197607753`). In RC220 è disponibile **Configurazione server → Convertitore PDF / PowerPoint** per amministratori. Le opzioni dei risultati collegati per titolo e risposte sono indipendenti. Vedi `docs/RC_CYCLE220_PDF_WORKER_AND_LINKED_RESULTS.it.md`. La nuova RC220 necessita ancora della CI.
 
@@ -63,7 +63,7 @@ Dopo la CI verde 40192172978 (qualità, build container e pubblicazione), questo
 
 > **Ultimo ciclo (22/10/2026):** Aggiunti riordino transazionale delle pagine e duplicazione delle definizioni senza voti. Vedere `docs/PAGE_SEQUENCE.it.md`. Test unitari locali superati; integrazione PostgreSQL/browser ancora da verificare. Funzionalità stimate **80%**, readiness **35%**.
 
-# Quorivio — 0.1.0-rc.1
+# Quorivio — 0.1.0-rc.2
 
 **Autore:** Alessandro De Salvo <braket71@gmail.com>  
 **Sorgenti:** https://github.com/desalvo/quorivio  

@@ -11,7 +11,7 @@ from rc_external_evidence import FACETS, PACKAGE_VERSION
 from rc_gate_audit import ROOT, LEDGER
 
 PROFILE = 'virtual-rc'
-VERSION = '0.1.0-rc.1'
+VERSION = '0.1.0-rc.2'
 
 
 def verify_contract():
@@ -62,7 +62,8 @@ def evaluate(commit, data, stable, origin):
                 score=points, gate_count=len(ledger), accepted_gates=len(rows),
                 gates=rows, checks=technical['checks'], build=technical['build'],
                 artifacts=technical['artifacts'], missing_required_files=[], unaccepted_gates=[],
-                stable=dict(ready=stable['release_candidate_ready'], score=stable['score'],
+                stable=dict(maintainer_review=stable.get('maintainer_review'),
+                            ready=stable['release_candidate_ready'], score=stable['score'],
                             accepted_gates=stable['accepted_gates'], gate_count=stable['gate_count'],
                             outstanding=stable['unaccepted_gates'], independent_evidence=FACETS),
                 authorizes_publication=False, authorizes_deployment=False)

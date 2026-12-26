@@ -49,6 +49,7 @@ def finish(pdf_path:Path,role:str,lang:str)->dict:
  header_photo=crop_jpg(PHOTOGRAPH,400,105)
  # Avoid extra file bloat by preparing a single compressed card per source.
  shot={name:contain_jpg(ARCH/(name+'.png'),620,520) for name in PHOTOS[role] if (ARCH/(name+'.png')).exists()}
+ original_streams={x for page in doc for x in page.get_contents()}
  overlaid=[]
  for i,page in enumerate(doc):
   if i==0:continue # cover already includes a large visual and factual metadata
@@ -109,6 +110,10 @@ def finish(pdf_path:Path,role:str,lang:str)->dict:
     expl=('Confronta sempre editor e partecipante in anteprima; prova audio, testi, invio e rete prima di usare il sistema con il pubblico.' if lang=='it' else 'Compare editor and audience views; test audio, text, submission and connectivity before your live event.')
     page.insert_textbox(fitz.Rect(tx,second.y0+55,second.x1-12,second.y1-13),expl,fontname='helv',fontsize=8.8,lineheight=1.32,color=COLORS[0],overlay=True)
   overlaid.append(i+1)
+ # Repeated running heads and redundant visual reminders must not interrupt
+ # the logical chapter sequence or the alternate text of the actual figures.
+ for x in {x for page in doc for x in page.get_contents()} - original_streams:
+  doc.update_stream(x,b'/Artifact BMC\n'+doc.xref_stream(x)+b'\nEMC\n')
  tmp=pdf_path.with_suffix('.visually-verified.pdf')
  doc.save(tmp,garbage=3,deflate=True)
  doc.close();tmp.replace(pdf_path)

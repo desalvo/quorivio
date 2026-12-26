@@ -1,18 +1,19 @@
 # Quorivio — portable handoff
 
-**UAHP v1.0 · 2026-12-26** · [main](https://github.com/desalvo/quorivio/tree/main) · [baseline 0e55f48e1e0a](https://github.com/desalvo/quorivio/commit/0e55f48e1e0af20b53c2e129deeaea9539eb4e61)
+**UAHP v1.0 · 2026-12-26** · [main](https://github.com/desalvo/quorivio/tree/main) · [baseline 444923adc290](https://github.com/desalvo/quorivio/commit/444923adc290e73e2004de51677f026c7767e8cf)
 
-0.1.0-rc.1 separates virtual RC acceptance from independent stable approval. Verify all 60 gates against 72 exact Actions steps, 14 jobs and three archives on the containing commit.
+0.1.0-rc.2 fixes the five RC1 control findings and tags all six bilingual manuals. Owner approved the 17 technical reviews. The 50 stable evidence requirements remain distinct.
 
-Baseline 0e55f48 passed full CI 51884594416. RC1 compiled locally and passed 1,280 Node tests and 42 focused checks. No completion is inferred for the containing commit until its own full campaign and preflight pass.
+Baseline 444923adc290 passed full CI 51926455822. RC2 passed the Chromium editor flow with PostgreSQL and eight local axe scans. Validate the containing commit against its own 14 jobs and 72 checks.
 
 ## Next steps / Prossimi passi
 
-Run the [virtual RC preflight](docs/RC1_VIRTUAL_IT_EN.md) with the completed main run ID and the exact checkout. A passing result is valid only for that commit. Production-like virtual tests are accepted for this RC. Physical devices, live providers and independent reviews stay separate. The stable matrix remains at **85.25%** (43 accepted, 17 partial). No publication, tag, release or deployment authorized.
+Run the [virtual RC preflight](docs/RC2_REVIEW_IT_EN.md) with the completed main run ID and the exact checkout. A passing result is valid only for that commit. Production-like virtual tests are accepted for this RC. Physical devices, live providers and external evidence stay separate. The stable matrix remains at **85.25%** (43 accepted, 17 partial). No publication, tag, release or deployment authorized.
 
 Per riprendere, verificare lo SHA su main e la CI completa. Usare il profilo virtual-rc per la candidata e il profilo stable per la stabile. Conservare le 50 evidenze indipendenti fuori da Git.
 
 ## Authoritative detailed project records
+- [docs/RC2_REVIEW_IT_EN.md](docs/RC2_REVIEW_IT_EN.md)
 - [docs/RC1_VIRTUAL_IT_EN.md](docs/RC1_VIRTUAL_IT_EN.md)
 - [docs/RC345_CANDIDATE_IT_EN.md](docs/RC345_CANDIDATE_IT_EN.md)
 - [docs/RC341_VISUAL_EXPORT_RUNTIME_GATE_IT_EN.md](docs/RC341_VISUAL_EXPORT_RUNTIME_GATE_IT_EN.md)

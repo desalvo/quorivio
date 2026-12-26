@@ -20,7 +20,7 @@
   },
   {
     "id": "Q-03",
-    "title": "Stable only: reconcile 17 independent reviews and 50 external evidence requirements.",
+    "title": "Stable only: collect and verify 50 pieces of external evidence for the 17 owner-approved reviews.",
     "status": "blocked",
     "evidence": [
       "tools/rc_external_evidence.py",
@@ -57,9 +57,21 @@
   {
     "id": "Q-07",
     "title": "Verify the virtual RC for each candidate SHA against the completed main campaign.",
-    "status": "in_progress",
+    "status": "done",
     "evidence": [
       "docs/RC1_VIRTUAL_IT_EN.md",
+      "tools/rc_virtual.py",
+      "https://github.com/desalvo/quorivio/commit/444923adc290e73e2004de51677f026c7767e8cf",
+      "https://github.com/desalvo/quorivio/actions/runs/51926455822"
+    ]
+  },
+  {
+    "id": "Q-08",
+    "title": "Verify the RC2 commit with full Actions, fresh manuals, isolated installation, RC1 upgrade and both preflights.",
+    "status": "in_progress",
+    "evidence": [
+      "docs/RC2_REVIEW_IT_EN.md",
+      "docs/validation/RC2_OWNER_REVIEW.json",
       "tools/rc_virtual.py"
     ]
   }

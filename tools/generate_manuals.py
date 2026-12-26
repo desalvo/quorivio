@@ -124,7 +124,7 @@ def render_one(role: str, lang: str, *, require_real: bool = False) -> tuple[Pat
     cover_image=(ASSETS/'quorivio-manual-cover.png').as_uri()
     role_label=ROLES[role][lang]
     caption=('DIAGRAMMI CONCETTUALI, FOTO SINTETICHE E SCHERMATE AUTENTICHE VERIFICATE' if lang=='it' else 'CONCEPTUAL DIAGRAMS, SYNTHETIC EDITORIAL PHOTOS AND VERIFIED REAL SCREENSHOTS')
-    info=('Documentazione tecnica | 10 novembre 2026' if lang=='it' else 'Technical documentation | 10 November 2026')
+    info=('Edizione del manuale' if lang=='it' else 'Manual edition')
     subtitle=('Guida operativa illustrata' if lang=='it' else 'Illustrated operational guide')
     toc_title='Indice' if lang=='it' else 'Contents'
     note=('Edizione RC293; certificazioni di sicurezza e infrastrutture reali restano separate.' if lang=='it' else 'RC293 edition; security and real infrastructure certifications remain separate.')
@@ -132,12 +132,12 @@ def render_one(role: str, lang: str, *, require_real: bool = False) -> tuple[Pat
     platform=('Server Linux amd64/arm64 (Docker, Podman, Kubernetes). Client via browser su Windows, macOS, Linux, iOS e Android.' if lang=='it' else 'Linux amd64/arm64 server (Docker, Podman, Kubernetes). Web clients on Windows, macOS, Linux, iOS and Android.')
     minimum=('Minimo indicativo per valutazione: 2 vCPU, 4 GiB RAM, 20 GiB disco oltre ai dati persistenti; dimensionare la produzione con misure.' if lang=='it' else 'Indicative evaluation minimum: 2 vCPU, 4 GiB RAM, 20 GiB disk plus persistent data; benchmark production sizing.')
     brand_logo=(ASSETS/'quorivio-logo.svg').as_uri()
-    details=(f'<strong>{html.escape(meta["name"])} · {html.escape(meta["version"])} · Build {html.escape(meta["build"])}</strong>'
+    details=(f'<strong>{html.escape(meta["name"])} · {html.escape(meta["version"])} · {info} {html.escape(meta["cycle"])}</strong>'
       f'<div>{contact} · <a href="mailto:{html.escape(meta["email"])}">{html.escape(meta["email"])}</a></div>'
       f'<div>{html.escape(meta["published"])} · {html.escape(meta["license"])} · <a href="{html.escape(meta["repository"])}">{html.escape(meta["repository"])}</a></div>'
       f'<div>{html.escape(platform)}</div><div>{html.escape(minimum)}</div>')
     document=f'''<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><title>{html.escape(title)} | Quorivio</title><style>{CSS}</style></head><body>
-    <section class="cover"><div class="cover-head"><div class="brand"><img class="cover-brand-logo" src="{brand_logo}" alt="Logo ufficiale Quorivio"/> Quorivio</div><div class="cover-kicker">{html.escape(subtitle)} · {html.escape(role_label)}</div><div class="cover-title">{html.escape(title)}</div><div class="cover-version">{html.escape(meta['version'])} • {html.escape(meta['build'])} • {info}</div></div>
+    <section class="cover"><div class="cover-head"><div class="brand"><img class="cover-brand-logo" src="{brand_logo}" alt="Logo ufficiale Quorivio"/> Quorivio</div><div class="cover-kicker">{html.escape(subtitle)} · {html.escape(role_label)}</div><div class="cover-title">{html.escape(title)}</div><div class="cover-version">{html.escape(meta['version'])} • {info} {html.escape(meta['cycle'])}</div></div>
     <img class="cover-picture" src="{cover_image}" alt="Quorivio event illustration"/>
     <div class="cover-details">{details}</div><div class="cover-disclaimer">{caption}<br>{note}</div></section>
     <section class="toc"><h1>{toc_title}</h1><p>{len(anchors)} {"capitoli" if lang=='it' else 'chapters'} · {"Edizione" if lang=='it' else 'Edition'} RC293</p><ul>{toc}</ul>
@@ -146,7 +146,7 @@ def render_one(role: str, lang: str, *, require_real: bool = False) -> tuple[Pat
     <main class="content">{markup}</main></body></html>'''
     OUTPUT.mkdir(parents=True,exist_ok=True)
     dest=OUTPUT/f'{role}-guide.{lang}.pdf'
-    HTML(string=document,base_url=str(SOURCE)).write_pdf(dest)
+    HTML(string=document,base_url=str(SOURCE)).write_pdf(dest, pdf_tags=True)
     finish_manual_pdf(dest,role,lang)
     WEB.mkdir(parents=True,exist_ok=True)
     shutil.copy2(dest,WEB/dest.name)
@@ -171,6 +171,8 @@ def main():
         for role in ('user','presenter','admin'):
             dest,chapters=render_one(role,lang,require_real=args.require_real)
             pdf=fitz.open(dest)
+            from manual_structure import check_manual
+            check_manual(pdf, lang, metadata()['version'])
             pages=pdf.page_count
             # Images must be embedded as actual PDF image objects. Older
             # publications escaped <figure> as printable Markdown text while
@@ -196,7 +198,7 @@ def main():
             if pages<14 or not any('Quorivio' in p.get_text() for p in pdf):
                 raise ValueError('Broken or unexpectedly short PDF: '+str(dest))
             if not any('RC293' in p.get_text() for p in pdf):
-                raise ValueError('Missing RC293 build identification: '+str(dest))
+                raise ValueError('Missing RC293 manual edition: '+str(dest))
             print(dest.name,'chapters',chapters,'pages',pages,'bytes',dest.stat().st_size)
             total+=pages
             pdf.close()

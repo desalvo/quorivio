@@ -2287,7 +2287,7 @@ main.participant-live-view .audience-widget-layout.stage-fidelity{
 .editor-ux-v2 .editor-widget-grid .editor-graphic-wrapper{position:relative;flex:0 0 64px!important;width:64px!important;min-width:58px!important;max-width:72px!important;height:68px!important;display:inline-flex!important;min-inline-size:0}
 .editor-ux-v2 .editor-widget-grid .editor-graphic-wrapper>.editor-icon-tool{width:100%!important;height:68px!important;max-width:100%!important;min-width:0!important;min-height:0!important;box-sizing:border-box!important;flex:0 0 auto!important}
 .editor-ux-v2 .editor-widget-grid .editor-graphic-wrapper>.editor-icon-tool svg{width:24px!important;height:24px!important}
-.editor-ux-v2 .editor-graphic-options{position:absolute!important;right:1px!important;bottom:1px!important;z-index:2!important;display:grid!important;place-items:center!important;border:1px solid #81dbe8!important;border-radius:5px!important;background:#166282!important;color:white!important;font-size:17px!important;line-height:1!important;width:23px!important;height:21px!important;min-width:0!important;min-height:0!important;padding:0!important;cursor:pointer!important}
+.editor-ux-v2 .editor-graphic-options{position:absolute!important;right:1px!important;bottom:1px!important;z-index:2!important;display:grid!important;place-items:center!important;border:1px solid #81dbe8!important;border-radius:5px!important;background:#166282!important;color:white!important;font-size:17px!important;line-height:1!important;width:32px!important;height:32px!important;min-width:32px!important;min-height:32px!important;padding:0!important;cursor:pointer!important}
 .editor-ux-v2 .editor-graphic-options:hover,.editor-ux-v2 .editor-graphic-options:focus-visible{outline:2px solid #ffde6c!important;outline-offset:1px!important}
 @media(max-width:760px){.editor-ux-v2 .editor-widget-grid .editor-graphic-wrapper{flex-basis:55px!important;width:55px!important;min-width:55px!important}}
 /* RC178: let the palette row follow its real, bounded wrapped content.
@@ -4366,3 +4366,16 @@ html:has(#quorivio-export-slide),body:has(#quorivio-export-slide),body:has(#quor
 #quorivio-export-slide .rehearsal-widgets{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;overflow:hidden!important;}
 #quorivio-export-slide :is(.rehearsal-widget,.linked-results){animation:none!important;transition:none!important;}
 .presentation-exports{display:flex;flex-wrap:wrap;gap:8px;align-items:center;}
+
+/* Keep the decorative rendering outside the thumbnail's spoken label. */
+.editor-ux-v2 .page-editor-thumb-face{position:relative;width:100%;isolation:isolate}
+.editor-ux-v2 .page-editor-thumb-face .page-editor-thumb{position:absolute;inset:0;height:100%;z-index:3}
+.editor-ux-v2 .page-editor-thumb-face>.page-editor-preview,.editor-ux-v2 .page-editor-thumb-face>.page-editor-thumb-number{pointer-events:none}
+/* Give both halves of each split tool their own touch area, including at 80% zoom. */
+body .editor-ux-v2 .editor-widget-grid .editor-icon-wrapper.editor-graphic-wrapper{
+  flex:0 0 98px!important;width:98px!important;min-width:98px!important;max-width:98px!important;gap:2px
+}
+body .editor-ux-v2 .editor-widget-grid .editor-graphic-wrapper>.editor-icon-tool{width:64px!important}
+body .editor-ux-v2 .editor-widget-grid .editor-graphic-wrapper>.editor-graphic-options{
+  position:static!important;align-self:center;flex:0 0 32px;height:46px!important;border-radius:8px!important
+}

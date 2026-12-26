@@ -117,6 +117,28 @@ async def await_revision(context,sid,aid,minimum,attempts=55):
   await asyncio.sleep(.2)
  raise AssertionError(f'Autosave did not persist revision {minimum} within deadline')
 
+async def verify_editor_controls(page, editor):
+ # Match the spoken names exactly. Widget text and keyboard help belong outside
+ # the name, even if the preview repeats the slide title.
+ for name in ('Importa sessione da locale', 'Esporta in locale (.quo)', 'Mostra pagina 1: Real editor'):
+  await expect(page.get_by_role('button', name=name, exact=True)).to_have_count(1)
+ for label in ('Forme', 'Linee'):
+  options=editor.get_by_role('button', name='Scegli tipo e formato: '+label, exact=True)
+  primary=editor.get_by_role('button', name='Aggiungi widget: '+label, exact=True)
+  await options.scroll_into_view_if_needed()
+  box=await options.bounding_box()
+  adjacent=await primary.bounding_box()
+  assert box and min(box['width'],box['height'])>=24, box
+  assert adjacent and adjacent['x']+adjacent['width']<=box['x'], 'overlapping graphic controls'
+  # Coordinates use the effective CSS zoom of the running application.
+  w,h=box['width'],box['height']
+  for x,y in ((1,h/2),(w-1,h/2),(w/2,1),(w/2,h-1)):
+   await page.touchscreen.tap(box['x']+x,box['y']+y)
+   await expect(page.locator('.graphic-preset-popup')).to_be_visible()
+   await page.keyboard.press('Escape')
+   await expect(page.locator('.graphic-preset-popup')).to_have_count(0)
+
+
 async def main():
  async with async_playwright() as pw:
   launch={'executable_path':os.environ['QUORIVIO_CHROMIUM_PATH']} if os.environ.get('QUORIVIO_CHROMIUM_PATH') else {}
@@ -136,6 +158,7 @@ async def main():
    editor=page.get_by_role('region',name='Editor grafico delle pagine')
    assert await editor.get_by_role('button',name='Esci',exact=True).count()==1
    assert await editor.locator('.editor-bottom-controls').count()==0
+   await verify_editor_controls(page, editor)
    widgets=page.locator('.widget-canvas-item');await expect(widgets).to_have_count(3)
    assert await widgets.evaluate_all('(els)=>els.map(e=>parseFloat(e.style.left))')==[10,40,75]
    await widgets.first.focus();await page.keyboard.press('ArrowRight')

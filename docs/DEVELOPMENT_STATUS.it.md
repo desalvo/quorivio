@@ -1,6 +1,6 @@
 # Quorivio 0.1.0-dev — RC293 — Manuali visuali compatti e brochure
 
-**[Quorivio 0.1.0-rc.1](RC1_VIRTUAL_IT_EN.md)** · Verifica virtuale su 60 criteri. Le verifiche indipendenti per la stabile restano separate.
+**[Quorivio 0.1.0-rc.2](RC2_REVIEW_IT_EN.md)** · Comandi accessibili e manuali con tag. Il responsabile ha approvato i 17 riesami. Le evidenze esterne per la stabile restano separate.
 
 **[RC345](RC345_CANDIDATE_IT_EN.md) · 2026-12-26** — Raccolta automatica delle prove per le 17 verifiche aperte, focus delle miniature e controlli di identità tra repliche.
 

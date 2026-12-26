@@ -6,7 +6,7 @@ import json
 import os
 from pathlib import Path
 from rc_gate_audit import audit, LEDGER, ROOT
-from rc_external_evidence import verify_packet
+from rc_external_evidence import verify_packet, PACKAGE_VERSION
 
 REQUIRED = (
  'README.md', 'README.it.md', 'docs/GDPR.en.md', 'docs/GDPR.it.md',
@@ -34,7 +34,12 @@ def preflight(root: Path = ROOT, ledger: Path = LEDGER,
         proof = verify_packet(evidence_dir, ledger_path=ledger, expected_commit=release_commit)
     elif evidence_dir is not None:
         proof = {'packet_valid': False, 'reason': 'Exact reviewed release commit missing'}
-    return {'profile': 'stable', 'release_candidate_ready': not missing and not unaccepted and proof['packet_valid'],
+    # A maintainer decision is recorded separately from per-environment evidence.
+    record = root / 'docs/validation/RC2_OWNER_REVIEW.json'
+    owner = json.loads(record.read_text()) if record.is_file() else None
+    if owner and owner.get('version') != PACKAGE_VERSION:
+        owner = None
+    return {'profile': 'stable', 'maintainer_review': owner, 'release_candidate_ready': not missing and not unaccepted and proof['packet_valid'],
             'score': result['score'], 'external_evidence': proof, 'missing_required_files': missing,
             'unaccepted_gates': unaccepted, 'gate_count': len(doc['gates']),
             'accepted_gates': len(doc['gates']) - len(unaccepted),
